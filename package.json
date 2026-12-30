@@ -1,0 +1,15 @@
+{
+  "name": "tool-tin-tuc-giao-thong-vn",
+  "version": "1.0.0",
+  "description": "Tool thu thập, phân loại tin tức giao thông tại Việt Nam và xuất ra file Excel kèm ngày giờ đăng và ngày giờ phát hiện.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "watch": "node src/index.js --watch 15"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "fast-xml-parser": "^4.5.3"
+  }
+}

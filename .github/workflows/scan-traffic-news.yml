@@ -1,0 +1,49 @@
+name: Quet Tin Giao Thong VN 24/7
+
+on:
+  schedule:
+    # Tự động chạy mỗi 15 phút (24/7 kể cả khi tắt máy tính)
+    - cron: '*/15 * * * *'
+  # Cho phép bấm nút "Run workflow" chạy ngay lập tức bất cứ lúc nào trên GitHub
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scan-traffic-news-vn
+  cancel-in-progress: false
+
+jobs:
+  scan-and-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Tải mã nguồn & dữ liệu lịch sử
+        uses: actions/checkout@v4
+
+      - name: Cài đặt Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Cài đặt thư viện
+        run: npm ci
+
+      - name: Quét tin giao thông VN & đồng bộ Google Sheets
+        env:
+          GOOGLE_SHEETS_WEBHOOK_URL: ${{ secrets.GOOGLE_SHEETS_WEBHOOK_URL }}
+          GOOGLE_SHEETS_SECRET: ${{ secrets.GOOGLE_SHEETS_SECRET }}
+        run: node src/index.js
+
+      - name: Lưu lịch sử phát hiện & file Excel mới nhất lên GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/articles.json output/tin_giao_thong_vn.xlsx
+          if git diff --staged --quiet; then
+            echo "Không có thay đổi mới cần lưu."
+          else
+            git commit -m "Cập nhật tin giao thông VN $(TZ=Asia/Ho_Chi_Minh date '+%d/%m/%Y %H:%M')"
+            git push
+          fi
