@@ -1,7 +1,159 @@
 {
-  "updatedAt": "2026-12-30T11:37:49.640Z",
-  "total": 361,
+  "updatedAt": "2026-12-30T13:46:43.601Z",
+  "total": 372,
   "articles": [
+    {
+      "title": "TP.HCM áp dụng loạt điều chỉnh giao thông khu vực Gò Vấp từ ngày mai 31-12",
+      "description": "Từ ngày mai 31-12, TP.HCM tổ chức lại một đoạn đường Lê Thị Hồng thành một chiều, cấm rẽ trái vào hẻm 11 Phạm Ngũ Lão trong giờ cao điểm và tháo dỡ một phần dải phân cách trên đường Phan Văn Trị khu vực Gò Vấp.",
+      "link": "https://tuoitre.vn/tphcm-ap-dung-loat-dieu-chinh-giao-thong-khu-vuc-go-vap-tu-ngay-mai-31-12-100261230172107335.htm",
+      "source": "Tuổi Trẻ",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "điều chỉnh giao thông"
+      ],
+      "publishedAt": "2026-12-30T17:49:00.000Z",
+      "detectedAt": "2026-12-30T13:46:34.304Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Hạ tầng chiến lược TP.HCM chào 2027 - Kỳ 8: Giải phóng mặt bằng hai tuyến metro nối Bình Dương cũ",
+      "description": "Hai tuyến metro nối khu vực Bình Dương cũ với tổng vốn khoảng 255.520 tỉ đồng sẽ được TP.HCM khởi công dự án di dời hạ tầng, giải phóng mặt bằng ngay những ngày đầu năm mới 2027.",
+      "link": "https://tuoitre.vn/ha-tang-chien-luoc-tphcm-chao-2027-ky-8-giai-phong-mat-bang-hai-tuyen-metro-noi-binh-duong-cu-100261229141411525.htm",
+      "source": "Tuổi Trẻ",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "TP.HCM, Bình Dương",
+      "matchedKeywords": [
+        "khởi công",
+        "giải phóng mặt bằng"
+      ],
+      "publishedAt": "2026-12-30T17:01:00.000Z",
+      "detectedAt": "2026-12-30T13:46:34.304Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Xe tải vào vùng phát thải thấp ở Hà Nội phải được cấp phép lưu thông",
+      "description": "Nhằm bảo đảm chuỗi cung ứng hàng hóa thiết yếu không bị gián đoạn khi Hà Nội mở rộng vùng phát thải thấp, CSGT Hà Nội tổ chức tiếp nhận hồ sơ cấp phép lưu thông cho xe tải đủ điều kiện.",
+      "link": "https://vnexpress.net/xe-tai-vao-vung-phat-thai-thap-o-ha-noi-phai-duoc-cap-phep-luu-thong-5161994.html",
+      "source": "VnExpress",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "lưu thông"
+      ],
+      "publishedAt": "2026-12-30T12:49:48.000Z",
+      "detectedAt": "2026-12-30T13:46:34.304Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Tăng tốc thi công dự án mở rộng quốc lộ 1A",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUzAzMGRvZUtOamNNTVEzY18tMDdMRTlPV0kwaC1LWmY0bTRycXUxV05UZDJkbXRnWHdfSUJMSjFnZFZMY1FqeWlSaVdoYU44UUxlQVVjYnBjWjl3cFJmUG9CQ3lyMkdwSE5RSFpWV29Dem1TMmo0bl9xcC04VUNYYk9wOWJkY1lFOWp4bzBXQkVRUQ?oc=5",
+      "source": "Báo và Phát thanh Truyền hình Hà Nội",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "mở rộng quốc lộ",
+        "thi công"
+      ],
+      "publishedAt": "2026-12-30T12:37:00.000Z",
+      "detectedAt": "2026-12-30T13:46:34.304Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Phân luồng giao thông phục vụ lễ bế mạc Festival Hoa Đà Lạt 2026",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnMtd2xuTC0zMl9sdVdLWk43VDRlZE1Oc0Q4TkRRalI0em1YX2M1T3pkdjQwWk9EQlVpVFpHVDdrVUR5LVVjb0lCTDlBNS1zSDNqMnlPS2Q4eUdOM0dGTGpSM0VIUTZaMXFoX3o1VXZhcjM0MTNvenpieFQybDJ0QWFUX3lxd3dWSzBTdE9jVXZObHlsRHI2SFpHc3RNTHc1eUVRbGJFa0JvTU1KaEE?oc=5",
+      "source": "Báo Xây dựng",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Lâm Đồng",
+      "matchedKeywords": [
+        "phân luồng giao thông",
+        "phân luồng"
+      ],
+      "publishedAt": "2026-12-30T11:57:00.000Z",
+      "detectedAt": "2026-12-30T13:46:34.304Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Gia hạn cấm xe khách từ 9 chỗ và xe tải từ 6 trục trên cao tốc La Sơn - Hòa Liên",
+      "description": "Ngày 30/12, Ban QLDA đường Hồ Chí Minh vừa có thông báo kéo dài thời gian tổ chức giao thông tạm thời trên tuyến cao tốc đoạn La Sơn - Hòa Liên từ ngày 1/1 - 30/6/2027 để đảm bảo an toàn trong quá trình thi công khắc phục sạt trượt.",
+      "link": "https://baoxaydung.vn/gia-han-cam-xe-khach-tu-9-cho-va-xe-tai-tu-6-truc-tren-cao-toc-la-son-hoa-lien-192261230161338822.htm",
+      "source": "Báo Xây Dựng (Giao thông)",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "TP.HCM, Quảng Trị",
+      "matchedKeywords": [
+        "cấm xe",
+        "cấm xe khách",
+        "thi công"
+      ],
+      "publishedAt": "2026-12-30T11:55:00.000Z",
+      "detectedAt": "2026-12-30T13:46:34.304Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Đèo D’Ran lưu thông trở lại bình thường, khơi thông cửa ngõ phía Đông Đà Lạt",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb0ptTW9DWmZQNHMwU0FIVWxkUTVpbDNQZEJkMGFlRVNqTTRxSUEycVptd2l0SVI0YXVxTlBtUmlFYTNPNXBjNUR1TWYzWEN4ZlZ5WXZpZWc4NnFsU3R2cG1oLXVTNWFadUp5SzRMUlU0SEo3ZGFPbHRNSWhncE9CdHQxMEVUV29yS1J5MnNQWVBQSTNhVXJkX3VkLXk1WllWblE5Y2d3ZEZaVmdGeHFoakY2N190Vmc5Z3drVWs2QQ?oc=5",
+      "source": "Trung tâm Nội dung số và Truyền thông",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Lâm Đồng",
+      "matchedKeywords": [
+        "lưu thông trở lại",
+        "lưu thông"
+      ],
+      "publishedAt": "2026-12-30T11:41:21.000Z",
+      "detectedAt": "2026-12-30T13:46:34.304Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Tất cả các phương tiện được lưu thông trở lại qua đèo D’Ran",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTmxMMlhNclU5V3FUZjVoTzFWaGdIb2EyakVubU9SWU1qVFlpUjBhbll4dDdKMmZzM3VFSFdzM1hyTEEtX0lZVmdOMVJ3WUx5cjl0Z3RrcXZUQnBHMkJyWHloQUxESWh1M2M5YUZjQkxiVlU1TVZyOWd1Ujl6eDFsLXJrdjI0WGdRc0FYOHhFeDhlb2t6ZnFiVUVXbjNGcmQ1UXNNQlpRVm5GUQ?oc=5",
+      "source": "Trung tâm Nội dung số và Truyền thông",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Lâm Đồng",
+      "matchedKeywords": [
+        "lưu thông trở lại",
+        "lưu thông"
+      ],
+      "publishedAt": "2026-12-30T11:20:55.000Z",
+      "detectedAt": "2026-12-30T13:46:34.304Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Phân luồng giao thông trung tâm Đà Lạt từ chiều 31/12 phục vụ Festival Hoa",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNckxaT1JsTjkzR0FMbkp6bXdpTkhsdUZIQXJyT3BHci02Z1RjQmNFYjNzRXNQcmZWT05ZRkNpTjhQQ2VOZ3ZRNzhRRXV6R3lBMWlIX0N4U0VGcjZKck9tYlRSUnZ2TDVQT0diUnUxNGRkb3NPM1E5RV9oeHhTaDlaQUJyTHpDZ0hScjVteFFkUnVqNzBRRkFtZXZTeFBCUQ?oc=5",
+      "source": "Vietnam.vn",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Lâm Đồng",
+      "matchedKeywords": [
+        "phân luồng giao thông",
+        "phân luồng"
+      ],
+      "publishedAt": "2026-12-30T11:20:44.000Z",
+      "detectedAt": "2026-12-30T13:46:34.304Z",
+      "isGoogleNews": true
+    },
     {
       "title": "Các xã, phường kiến nghị nhiều vấn đề 'nóng' với Chủ tịch UBND TP.HCM Lê Quốc Phong",
       "description": "Gỡ vướng mặt bằng, bố trí quỹ đất tái định cư, giải tỏa ùn tắc giao thông và đầu tư trường công lập chuyên biệt cho trẻ tăng động là những vấn đề được cán bộ nhiều xã, phường kiến nghị lãnh đạo TP.HCM sớm tháo gỡ.",
@@ -451,6 +603,24 @@
       "publishedAt": "2026-12-30T08:04:20.000Z",
       "detectedAt": "2026-12-30T10:38:46.264Z",
       "isGoogleNews": false
+    },
+    {
+      "title": "Lãnh đạo TP Cần Thơ kiểm tra, thúc đẩy tiến độ thi công Dự án Nâng cấp, mở rộng quốc lộ 91 (đoạn từ Km0-Km7)",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdDY1dDljV1lPaW5VaUpDeS0zb2VvNWNXWmcxUFNMdVh5THRCQmdLRkxJTHptblkzMFBYUmJWRnRPUTlrX2VmelA3TGlMYm5SbUczYUItTWpOUlBTQ0FWN1dobkRBbDByQjROTEVyaDlULXltUzYzTF9HbWpOM1IzTGlBa2JvXzVvTkdPLV9MSzB2OElLVkpJY0lkeC0xcG1zaWNVc2dvOG82d2JFRWFmbEY4YnMzakZORkp5X0FsZ1BLd05lS1FDMjIxVlZ3aHRZ?oc=5",
+      "source": "Báo Cần Thơ",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Cần Thơ",
+      "matchedKeywords": [
+        "mở rộng quốc lộ",
+        "thi công",
+        "nâng cấp"
+      ],
+      "publishedAt": "2026-12-30T07:49:00.000Z",
+      "detectedAt": "2026-12-30T13:46:34.304Z",
+      "isGoogleNews": true
     },
     {
       "title": "Quốc lộ 28 qua Lâm Đồng thông xe trở lại sau hơn 2 tháng bị chia cắt",
@@ -1155,6 +1325,22 @@
       "publishedAt": "2026-12-30T00:00:00.000Z",
       "detectedAt": "2026-12-30T10:38:46.264Z",
       "isGoogleNews": false
+    },
+    {
+      "title": "Sạt lở nghiêm trọng nhiều tuyến đường | Thời sự 19h",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5QcS1SbVlmUUFGeklVTmJ5MGdzVjdrOTE0TGtsMDNMY3FLMDliX3VyV0FuRHhYSXVWTVNfNFdkb3M?oc=5",
+      "source": "VTVgo",
+      "categoryId": "ngap_lut",
+      "categoryName": "Lũ lụt / Ngập nước / Sạt lở",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "sạt lở"
+      ],
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "detectedAt": "2026-12-30T13:46:34.304Z",
+      "isGoogleNews": true
     },
     {
       "title": "Hà Nội cấm xe công nghệ chạy xăng lưu thông trong khu vực 3",
