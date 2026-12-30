@@ -1,7 +1,24 @@
 {
-  "updatedAt": "2026-12-30T11:11:12.966Z",
-  "total": 360,
+  "updatedAt": "2026-12-30T11:33:28.398Z",
+  "total": 361,
   "articles": [
+    {
+      "title": "Các xã, phường kiến nghị nhiều vấn đề 'nóng' với Chủ tịch UBND TP.HCM Lê Quốc Phong",
+      "description": "Gỡ vướng mặt bằng, bố trí quỹ đất tái định cư, giải tỏa ùn tắc giao thông và đầu tư trường công lập chuyên biệt cho trẻ tăng động là những vấn đề được cán bộ nhiều xã, phường kiến nghị lãnh đạo TP.HCM sớm tháo gỡ.",
+      "link": "https://thanhnien.vn/cac-xa-phuong-kien-nghi-nhieu-van-de-nong-voi-chu-tich-ubnd-tphcm-le-quoc-phong-185261230162636922.htm",
+      "source": "Thanh Niên",
+      "categoryId": "ket_xe",
+      "categoryName": "Kẹt xe / Ùn tắc",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "ùn tắc giao thông",
+        "ùn tắc"
+      ],
+      "publishedAt": "2026-12-30T11:17:00.000Z",
+      "detectedAt": "2026-12-30T11:33:20.025Z",
+      "isGoogleNews": false
+    },
     {
       "title": "Lâm Đồng mở đường tạm qua điểm sạt lở Quốc lộ 28",
       "description": "",
