@@ -1,5 +1,5 @@
 import { CATEGORIES } from './classifier.js';
-import { formatVietnamDateTime } from './excelExporter.js';
+import { formatVietnamDateTime, isArticleNew } from './excelExporter.js';
 
 /**
  * Đẩy danh sách tin tức giao thông đã phân loại lên Google Sheets thông qua Google Apps Script Web App.
@@ -26,7 +26,7 @@ export async function syncToGoogleSheets(articles, { webhookUrl, secret, scanTim
       location: a.location || 'Việt Nam',
       publishedAt: formatVietnamDateTime(a.publishedAt),
       detectedAt: formatVietnamDateTime(a.detectedAt),
-      isNew: Boolean(scanTime && a.detectedAt === scanTime),
+      isNew: isArticleNew(a, scanTime),
       title: a.title,
       source: a.source || 'Xem bài báo',
       link: a.link,

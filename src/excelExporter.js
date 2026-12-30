@@ -5,6 +5,26 @@ import { CATEGORIES } from './classifier.js';
 
 const CATEGORY_MAP = new Map(CATEGORIES.map((c) => [c.id, c]));
 
+export const NEW_ARTICLE_WINDOW_HOURS = 6;
+
+/**
+ * Kiểm tra bài viết có nằm trong khoảng N tiếng gần nhất (mặc định 6 tiếng) hay không.
+ * Ưu tiên tính theo ngày giờ đăng (publishedAt); nếu thiếu thì tính theo ngày giờ phát hiện (detectedAt).
+ */
+export function isArticleNew(article, referenceIsoTime, hours = NEW_ARTICLE_WINDOW_HOURS) {
+  const refMs = new Date(referenceIsoTime || Date.now()).getTime();
+  const articleIso = article?.publishedAt || article?.detectedAt;
+  if (!articleIso || Number.isNaN(refMs)) return false;
+
+  const articleMs = new Date(articleIso).getTime();
+  if (Number.isNaN(articleMs)) return false;
+
+  const diffMs = refMs - articleMs;
+  const maxMs = hours * 60 * 60 * 1000;
+  // Cho phép lệch đồng hồ tối đa 30 phút về tương lai
+  return diffMs <= maxMs && diffMs >= -30 * 60 * 1000;
+}
+
 /**
  * Định dạng ISO timestamp sang giờ Việt Nam (UTC+7): DD/MM/YYYY HH:mm
  */
@@ -69,7 +89,7 @@ function populateArticleSheet(workbook, sheetName, articles, latestScanTime) {
   applyHeaderStyle(ws.getRow(1));
 
   articles.forEach((article, idx) => {
-    const isNew = Boolean(latestScanTime && article.detectedAt === latestScanTime);
+    const isNew = isArticleNew(article, latestScanTime);
     const sourceLabel = article.source || 'Xem bài báo';
 
     const row = ws.addRow({
