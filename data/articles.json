@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T13:46:43.601Z",
-  "total": 372,
+  "updatedAt": "2026-12-30T18:39:23.228Z",
+  "total": 386,
   "articles": [
     {
       "title": "TP.HCM áp dụng loạt điều chỉnh giao thông khu vực Gò Vấp từ ngày mai 31-12",
@@ -34,6 +34,57 @@
       "publishedAt": "2026-12-30T17:01:00.000Z",
       "detectedAt": "2026-12-30T13:46:34.304Z",
       "isGoogleNews": false
+    },
+    {
+      "title": "Gia Lai: Tháng 1/2027 sẽ hoàn thiện thủ tục cấp mỏ thi công cao tốc Quy Nhơn - Pleiku",
+      "description": "Ban QLDA các công trình Giao thông và Dân dụng tỉnh Gia Lai cho biết, dự kiến tháng 1/2027 tỉnh Gia Lai sẽ hoàn thành thủ tục cấp mỏ để đảm bảo cung cấp vật liệu xây dựng (VLXD) cho các nhà thầu thi công dự án cao tốc Quy Nhơn - Pleiku.",
+      "link": "https://baoxaydung.vn/gia-lai-thang-1-2027-se-hoan-thien-thu-tuc-cap-mo-thi-cong-cao-toc-quy-nhon-pleiku-19226123019220182.htm",
+      "source": "Báo Xây Dựng (Giao thông)",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Bình Định, Gia Lai",
+      "matchedKeywords": [
+        "thi công cao tốc",
+        "dự án cao tốc",
+        "thi công"
+      ],
+      "publishedAt": "2026-12-30T14:31:00.000Z",
+      "detectedAt": "2026-12-30T18:39:13.201Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Đèo Cả đề xuất lưu thông miễn phí trên hai cao tốc dịp Tết Đinh Mùi 2027",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHFVdUs3aHZnOFNsRlNkbS1GYzllcjk3Zl9pY0JSTnVYTGdoZlJzR0o2WG1WNnItMUZYQWZtN0QzaE9rLUdHTlN6dFlaaHl1RFBPVS10NGlJX1k0SndHMTFsUFk0NFYxYllUNHRPVnVCeHBsUkRnMVJNcGJOV0E0Z012ZmRaS0hkdjlZMEo0NXJSTTU2YTc1ZGpIUQ?oc=5",
+      "source": "Vietnam.vn",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Khánh Hòa",
+      "matchedKeywords": [
+        "lưu thông"
+      ],
+      "publishedAt": "2026-12-30T14:21:21.000Z",
+      "detectedAt": "2026-12-30T18:39:13.201Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Thí điểm Giai đoạn 2 Vùng phát thải thấp: Cấm xe máy công nghệ chạy xăng, ô tô dưới chuẩn khí thải 4",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObUI4U1dJNlZLaUNxQ3k4N3YyWHVLX3JQbTAwWmNlRE5UVmpLTlRZaGZ1YmxmMWVoMzZqNHRUZjVpZk5TR3RHTjRCMDRYVnpVaTJ0UDRRV3VGYTFzZ0FxQUkwTmk0R2xySHJ2SFMwMFhLcms2WlNvMHIzbkRaVXRoYlgtQmF2cEtFeWFMMEpONUxsVnBVWGdYWWJvWmVBZGFRNFZONkJaWmU0eE5BdHlvcnl1SVlMajh6NG5YMXh5ZVJENWxCYUVac0E1RGJ4V1lyZnVUaUh2NG5qNGtF?oc=5",
+      "source": "VOV Giao Thông",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "cấm xe",
+        "cấm xe máy"
+      ],
+      "publishedAt": "2026-12-30T14:13:00.000Z",
+      "detectedAt": "2026-12-30T18:39:13.201Z",
+      "isGoogleNews": true
     },
     {
       "title": "Xe tải vào vùng phát thải thấp ở Hà Nội phải được cấp phép lưu thông",
@@ -83,6 +134,22 @@
       ],
       "publishedAt": "2026-12-30T11:57:00.000Z",
       "detectedAt": "2026-12-30T13:46:34.304Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Cảnh sát giao thông Ninh Bình: Kéo giảm tai nạn giao thông bằng phòng ngừa từ gốc",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZ2I0QTVpRjc3UDhySUcybTBjbUx4OGc0MHdrZ1ZpaW90VlZNbGZkVGZEQW5BUWZPUFV1Z0g2SHc5ZmJvNjBuR2JXUUN1Nm5GYkozTlNtMlpfTnUwSVZyZHlRUjVYY2lDMFViaHR0LUh6Z2RaMGdvUmpqZEItQnpsLUhLZFZaQm5ZOURUemcyZzI5aDAyQjZrdHdBUzRKcjdhWUx4bnItMXNJdzgySXdyQmZfVERlWHJyajFnVjlTWmxvdDFaeU4tSzVCeDh6OUQ5X3lBQTIwVlBQUTAyQ3c?oc=5",
+      "source": "Báo Thanh tra",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Ninh Bình",
+      "matchedKeywords": [
+        "tai nạn giao thông"
+      ],
+      "publishedAt": "2026-12-30T11:55:15.000Z",
+      "detectedAt": "2026-12-30T18:39:13.201Z",
       "isGoogleNews": true
     },
     {
@@ -1340,6 +1407,23 @@
       ],
       "publishedAt": "2026-12-30T00:00:00.000Z",
       "detectedAt": "2026-12-30T13:46:34.304Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Hà Nội: Hoạt động trung chuyển hàng hóa gây ùn tắc giao thông",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBqcm5MVWZOM1hlREVEU2dEMEd6UjVQakREZWd1LTN3cUpoWWlsbnBucGROejNxU1pibnJJNXFSUHQ?oc=5",
+      "source": "VTVgo",
+      "categoryId": "ket_xe",
+      "categoryName": "Kẹt xe / Ùn tắc",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "ùn tắc giao thông",
+        "ùn tắc"
+      ],
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "detectedAt": "2026-12-30T18:39:13.201Z",
       "isGoogleNews": true
     },
     {
@@ -2751,6 +2835,23 @@
       "isGoogleNews": true
     },
     {
+      "title": "Đề xuất cho người dân tự giải quyết va chạm giao thông không nghiêm trọng",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYXRLNzlzWDRJa1NJZDl2Nms2YVU1eFNpRnRuSUIxTlZtUU1JMGszd1RGRVk0YWtyTnd2STJkQnROWlprWHVQaWhnMHMyQVFaN1pKNTA2VTVjbnJUbEFHV0NMYVlDeHR2MVhvS25GdE82Q0xtSHZUU0YtNnJTdlR0R0ZveVdzbjVKcjFWZlJudHhSWmJHQTZZamZWMmhNWFpVT1ZNeHRYbGdVSEF2d3BabklxUGo?oc=5",
+      "source": "Báo Tri thức và Cuộc sống",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "va chạm giao thông",
+        "va chạm"
+      ],
+      "publishedAt": "2026-12-28T12:25:00.000Z",
+      "detectedAt": "2026-12-30T18:39:13.201Z",
+      "isGoogleNews": true
+    },
+    {
       "title": "Đẩy nhanh giải phóng mặt bằng dự án đường Vành đai 4 TPHCM",
       "description": "Chiều 28-12, đồng chí Hoàng Nguyên Dinh, Phó Chủ tịch UBND TPHCM đến khảo sát và làm việc với các địa phương ở khu vực Bình Dương, nơi có dự án đường Vành đai 4 TPHCM đi qua. TPHCM đề xuất bổ sung Vành đai 4 và 5 để tăng kết nối liên vùng Khẩn trương gỡ vướng mặt bằng, vật liệu, vốn cho Dự án Vành đai 4 TPHCM",
       "link": "https://www.sggp.org.vn/day-nhanh-giai-phong-mat-bang-du-an-duong-vanh-dai-4-tphcm-post888956.html",
@@ -3670,6 +3771,23 @@
       "isGoogleNews": true
     },
     {
+      "title": "TPHCM lên phương án vận tải và phân luồng giao thông dịp Tết Dương lịch 2027",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbDRFUEdjSWthUlZNdUJiNEZBMTBuYVZKenk1dlh3MHJSQTAtZllRX1BycUpzUU5wS1NoZTJ1N29aMUFReDNwOUFoLVFMS0dUU2tfTXhoaXpOblZXWlR5SExHeEJmSVpWRDRORGVwRUxjX1ZHQm5ZWmlBX211akxiU2JGTWM1VTVOUG1nclp5NklfTWQ0cXpCR2lvXzZjLXlkNXdhLU45Q0xJdE9vUm5veElnYjQyQ0RZZGN1alBmNkZsRXUyMGNEMjBsbllOVm5RakZpdTBVT2QyZw?oc=5",
+      "source": "VOH",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "phân luồng giao thông",
+        "phân luồng"
+      ],
+      "publishedAt": "2026-12-27T13:57:52.000Z",
+      "detectedAt": "2026-12-30T18:39:13.201Z",
+      "isGoogleNews": true
+    },
+    {
       "title": "Phó Thủ tướng Phan Văn Giang dự lễ thông xe kỹ thuật cầu Gia Bảy ở Thái Nguyên",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNclY3RnNZVUVmOHNuTENPMk92LUdsYTRJWmxMX3QtNnFsblN2cjFDd19DdTRuQ0tYb05HZEFkYV9RM3FxRGROWnpfYkpGbHZwTVZXZktGbzhtWllvakxfMjIxYTBVZVhSMWlPd2NlYmR5S2psa2V6QndtbnFZM0UwLV9NX3pqaHNOZ3A1ZEgwR3owZEZ0alFVWlYydmtMeHZvYmRfSFFzbmVqZnA1ZUlaalhuY2hfaDdMMHhSdnFfeTFEZw?oc=5",
@@ -3984,6 +4102,22 @@
       ],
       "publishedAt": "2026-12-27T02:24:00.000Z",
       "detectedAt": "2026-12-30T10:38:46.264Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Đắk Lắk: Công an tỉnh ra quân phòng ngừa tai nạn giao thông từ gốc dịp Tết Đinh Mùi",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc2s2a19aZjNNRkN6MXNBb3FyQnVobWtuNHZEQ21SZHdhZTlCTlN4TmxRWE5WTmNUZktrb3h2X1dNaGtjVG1uXzRLTmxwNFl3TU5XX2dvQTdnTE81emFfQWRzQmZCWFQ3cG9BT01nZlB1ZUxJMy00dUFQc19ONklfT0tsdVZEQ1RpeXFCakt3X1A0VUZCVnVjcjJHUUFpSFVpQmtTQmFzUkVORjdGcDBYdzgtY29pVEdUdDRfX0tMdw?oc=5",
+      "source": "Sở hữu Trí tuệ và Sáng tạo",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Đắk Lắk",
+      "matchedKeywords": [
+        "tai nạn giao thông"
+      ],
+      "publishedAt": "2026-12-27T00:45:00.000Z",
+      "detectedAt": "2026-12-30T18:39:13.201Z",
       "isGoogleNews": true
     },
     {
@@ -4382,6 +4516,23 @@
       ],
       "publishedAt": "2026-12-26T06:46:00.000Z",
       "detectedAt": "2026-12-30T10:38:46.264Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Truy xét hai đối tượng chặn đường, đánh người vì mâu thuẫn sau va chạm giao thông",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa21ITGpBbEdldnVWdXZfMzJQOXE5clhLbVh2QkNMTjVmSjVSWC1PMy1Icm5jb0prLVBTcUEwaUs4S2pXeFNPWDNxUmdoNXBUSEJ0VVIzLW10YkpCSEhReldtcUhkN2ZwR3FUZ1drQUxpUVllWWhGU29uSkNYR1Q4YUlSTy1LbEhxS05nQnJKM3lYZWJCdHZadVZEMTA0Nk0xYVUzdjY3N1MxWXNJQmhaYXFhMUdhMWpwZzczcEFNamRjWTJBaUpJ?oc=5",
+      "source": "Báo Bảo vệ pháp luật",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "va chạm giao thông",
+        "va chạm"
+      ],
+      "publishedAt": "2026-12-26T06:45:00.000Z",
+      "detectedAt": "2026-12-30T18:39:13.201Z",
       "isGoogleNews": true
     },
     {
@@ -4843,6 +4994,41 @@
       "isGoogleNews": true
     },
     {
+      "title": "[Video] Đường liên xã Thị Sơn xuống cấp, tiềm ẩn nguy cơ tai nạn giao thông",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeW1rcHdXZ21URjJWdDFvYlJrWVpBUFhBM1FYdGloNDI2SEtoQzVCaWY2MGlvSVRNNk5rekhJSmpHMzJ2WXFQRVFyWExjajJVSmluQmdIX191UnBfcHZTTWVmeUk3SXpTMi00MnFIa01Jem1NOExsWDR3cTFjZkpvbnZzRlVzcE9yR280dkdkVnM5dDE0RWVoajRIWEJiWUM5aFRjYXBKQk1qMUhHV0E?oc=5",
+      "source": "Báo Hà Tĩnh",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [
+        "Sự cố giao thông khác"
+      ],
+      "location": "Hà Tĩnh",
+      "matchedKeywords": [
+        "tai nạn giao thông",
+        "tiềm ẩn nguy cơ tai nạn"
+      ],
+      "publishedAt": "2026-12-25T23:00:00.000Z",
+      "detectedAt": "2026-12-30T18:39:13.201Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Tai nạn giao thông trên địa bàn tỉnh Gia Lai giảm cả 3 tiêu chí",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSWRyQzhYX1J4YkhZbjlGQXlYUEVWX1RYN3k5dDM4OElRVkRhaVVnQTk4MkF2NTNQWWlwZzREckxUMUlEQ1FtdEpCMG1zLUdmc2FZMVIzdTFkT1psOC1sT3VhT01HSDBvekE4RWpSd0Z6SmNrWUM0MFFQWGhWTWx4ZWx1WVdadzFLdzYtY1NnZVc2azd6QVFwR3hwaEl2VDUxaWxoc29qTQ?oc=5",
+      "source": "Báo Gia Lai",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Gia Lai",
+      "matchedKeywords": [
+        "tai nạn giao thông"
+      ],
+      "publishedAt": "2026-12-25T22:34:33.000Z",
+      "detectedAt": "2026-12-30T18:39:13.201Z",
+      "isGoogleNews": true
+    },
+    {
       "title": "Loạt 'điểm nóng' kẹt xe ở TP.HCM dịp Tết 2027: Đi qua những khu vực này cần lưu ý",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVXhBb0xKRTVGUnBUWnJYdjFEamdoTnJTVjdvbEpxNkUwVVlScXR3WDJWbUVpRGdVdmpSU1ZLZ21vbFBDWklwTkJCZFBqS3ZoUmNwdkh0U2hoZEw1TThMYW9saTRGX2dnYzRZdVpiSFNQRzB3b2xNZ2VuU2VGd3d1X3JLV0tWbDBGRHRRLVBsRGw2OUJHOWZkcDhIR0REU1ZTamFKT2xpY0pMbHE2M0xNVW9wNy1qblBSNm5LOHhB?oc=5",
@@ -4856,6 +5042,23 @@
       ],
       "publishedAt": "2026-12-25T22:12:00.000Z",
       "detectedAt": "2026-12-30T10:38:46.264Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Thông tin cầu Đông Kinh nứt, cấm xe tải là không chính xác",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ2NwZ0Jybk1yVW9FTDVaa3R0Uzk5NXJjbGY1XzBxZGRUMTZObzh1WTRTWG5UOEItNXd6WnZqUGt0WXdzOU1tcmhaWjVFZ3lnVTNJc1lDcnVfcnZ1blZ1OXlxalJ2YnhtRVlyc2FMblpwdE5sYkZneTM4MVVZUmdoR2h6aHlUZlBCOFdoQ2JYN2tDRjhpYzhSV1FLLTJYZjJrOWFIY0RKdGQ3Zw?oc=5",
+      "source": "Baolangson.vn",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "cấm xe",
+        "cấm xe tải"
+      ],
+      "publishedAt": "2026-12-25T19:09:48.000Z",
+      "detectedAt": "2026-12-30T18:39:13.201Z",
       "isGoogleNews": true
     },
     {
@@ -5216,6 +5419,23 @@
       "publishedAt": "2026-12-25T08:34:00.000Z",
       "detectedAt": "2026-12-30T10:38:46.264Z",
       "isGoogleNews": false
+    },
+    {
+      "title": "Đề xuất cho phép tự thỏa thuận giải quyết va chạm giao thông ở mức độ nhẹ",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRHNzbTRMeWFUa014MkhhOGpEY3RwZXppNk1zczRjUV9NZjNBd0czWVZUcy1waUNUOVJLbDhxYW9xQU1MVkl2VFlNcFRCWHM2ZmkwUnVGRW1JcHhyV2pweFdEaXN1TEwzdUlFVS0zYVEyZGg0V2RXSlBDand4NjZ0X3lZZzVqSjhMM3h3ZHJFeExHZkhjSFc3ZWtZZWpUSTVSR1NVblNUcXJGZw?oc=5",
+      "source": "Báo Hànộimới",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "va chạm giao thông",
+        "va chạm"
+      ],
+      "publishedAt": "2026-12-25T07:28:20.000Z",
+      "detectedAt": "2026-12-30T18:39:13.201Z",
+      "isGoogleNews": true
     },
     {
       "title": "17km Vành đai 3 TPHCM khai thác, xe nào được phép lưu thông?",
@@ -5776,6 +5996,22 @@
       ],
       "publishedAt": "2026-12-24T06:02:00.000Z",
       "detectedAt": "2026-12-30T10:38:46.264Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Cục CSGT đề xuất các bên tự thỏa thuận vụ tai nạn nhẹ, không cần báo công an",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNckhCU1VqdkNkRGdyVmRFUHZGOXFHdUhrcFdNNlZfZW03anM1QTdwS1l2bllBTlliR1VxSUx4WVNZV2FBR2lubWczX28wLS1SMW02SGdSS2tNMFp4dzVwNEU5X1BVUXczQ2dLLUpJR3BLTTNoMHZTZ2l1ZnlvUl9FeXMwTDJNRGRPNkJteTRSV095S0RtSEpiQ21YOTc5TDlsZnN3NFNVeERXUDZvQldxOHZrYU5NZUVCSEdzTkN3?oc=5",
+      "source": "VOV Giao Thông",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "vụ tai nạn"
+      ],
+      "publishedAt": "2026-12-24T05:44:00.000Z",
+      "detectedAt": "2026-12-30T18:39:13.201Z",
       "isGoogleNews": true
     },
     {
