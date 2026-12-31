@@ -1,7 +1,801 @@
 {
-  "updatedAt": "2026-12-31T00:04:33.051Z",
-  "total": 396,
+  "updatedAt": "2026-12-31T06:21:34.312Z",
+  "total": 447,
   "articles": [
+    {
+      "title": "TP.HCM cấm nhiều tuyến đường từ 14h chiều nay để phục vụ chương trình đón năm mới 2027",
+      "description": "Từ 14h ngày 31-12, nhiều tuyến đường khu vực trung tâm TP.HCM sẽ bị cấm xe để phục vụ chương trình biểu diễn nghệ thuật và bắn pháo hoa đón năm mới 2027. Từ 19h cùng ngày, giao thông tại khu vực Bình Dương và Bà Rịa - Vũng Tàu cũng được điều chỉnh.",
+      "link": "https://tuoitre.vn/tphcm-cam-nhieu-tuyen-duong-tu-14h-chieu-nay-de-phuc-vu-chuong-trinh-don-nam-moi-2027-10026123111592997.htm",
+      "source": "Tuổi Trẻ",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "TP.HCM, Bà Rịa - Vũng Tàu, Bình Dương",
+      "matchedKeywords": [
+        "cấm xe"
+      ],
+      "publishedAt": "2026-12-31T12:17:00.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "CSGT Hà Nội phân luồng xe đi vào làn khẩn cấp vành đai 3 trên cao",
+      "description": "Phòng CSGT Công an Hà Nội vừa thông báo cho phép phương tiện đi vào làn khẩn cấp Vành đai 3 trên cao để phòng ngừa ùn tắc.",
+      "link": "https://vietnamnet.vn/csgt-ha-noi-phan-luong-xe-di-vao-lan-khan-cap-vanh-dai-3-tren-cao-2590297.html",
+      "source": "VietNamNet",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "ùn tắc",
+        "phân luồng"
+      ],
+      "publishedAt": "2026-12-31T06:20:13.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Tòa tuyên y án tài xế, mẹ nữ sinh ở Vĩnh Long ôm di ảnh con khóc nức nở",
+      "description": "Tòa phúc thẩm bác kháng cáo của bị cáo Nguyễn Văn Bảo Trung và gia đình nữ sinh tử vong trong vụ tai nạn giao thông ở Vĩnh Long, giữ nguyên mức án 2 năm 6 tháng tù. Sau phiên xử, mẹ nạn nhân ôm di ảnh con gái bật khóc nức nở.",
+      "link": "https://vietnamnet.vn/toa-tuyen-y-an-tai-xe-tong-tu-vong-nu-sinh-o-vinh-long-2590118.html",
+      "source": "VietNamNet",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Vĩnh Long",
+      "matchedKeywords": [
+        "tai nạn giao thông",
+        "vụ tai nạn"
+      ],
+      "publishedAt": "2026-12-31T06:19:55.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "TP.HCM khởi động dự án mở rộng đường Phan Anh - An Dương Vương hơn 4.300 tỉ đồng",
+      "description": "TP.HCM vừa công bố kế hoạch lựa chọn nhà thầu lập báo cáo nghiên cứu khả thi dự án mở rộng đường Phan Anh - An Dương Vương hơn 4.300 tỉ đồng.",
+      "link": "https://thanhnien.vn/tphcm-khoi-dong-du-an-mo-rong-duong-phan-anh-an-duong-vuong-hon-4300-ti-dong-18526123112352553.htm",
+      "source": "Thanh Niên",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "mở rộng đường"
+      ],
+      "publishedAt": "2026-12-31T06:07:00.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Dự án cầu Trần Hưng Đạo: 828 kỹ sư, công nhân thi công \"xuyên\" Tết Dương lịch 2027",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWVfazJMNl9Od2tGcDVHMjRVYkl1cGdwY0tyamJfS0xlZE4xRkZUOWYyMXdfSlpKVFNFQ1JnamlFM3FVZUdkWU00R1NGSUFocXZweHlESnJEVkJ3SUdmSnZvdHRKbE1HWE9ZLVVTbzhFNmF6WFRBdGpKU1NpMU1FMGpjcV90aXYtU1NqeHAxSjFldVdUbE91XzdJaG9RNDREVDVUbHB2VlFDaWNnU0NkTw?oc=5",
+      "source": "Báo Dân Việt",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2026-12-31T05:49:56.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "TPHCM điều chỉnh giao thông nhiều tuyến đường",
+      "description": "Nhằm bảo đảm trật tự an toàn giao thông phục vụ chương trình biểu diễn nghệ thuật và bắn pháo hoa chào năm mới 2027, Phòng Cảnh sát giao thông, Công an TPHCM thông báo điều chỉnh giao thông nhiều tuyến đường trên địa bàn thành phố. Tết Dương lịch 2027: Tưng bừng chuỗi hoạt động văn hóa - nghệ thuật, du lịch Cơ quan khí tượng cảnh báo liên tục có không khí lạnh dịp Tết Dương lịch 2027 Dự báo TPHCM nắng ban ngày và trời mát về đêm dịp Tết Dương lịch 2027",
+      "link": "https://www.sggp.org.vn/tphcm-dieu-chinh-giao-thong-nhieu-tuyen-duong-post889394.html",
+      "source": "Sài Gòn Giải Phóng",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "điều chỉnh giao thông"
+      ],
+      "publishedAt": "2026-12-31T05:36:09.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Huế phân luồng giao thông phục vụ đêm Countdown 2027",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZldBb183V3FRNEh0d05MTmZFUXdYMHJaZWg4TlhoVmszbzRrUDUxSVNZMXBfWDBqd01meXpkLUNYSmJNU3NadktzZDBQd0I0MG1LU2ZIblRXckF1UGw4RkFZbi1RVzZtMkFOWkZJSW1WVmhuUEVhaFZIZHBiZ1p6R2dQSVhHdXhfV1E?oc=5",
+      "source": "Báo Công Lý",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Huế",
+      "matchedKeywords": [
+        "phân luồng giao thông",
+        "phân luồng"
+      ],
+      "publishedAt": "2026-12-31T05:12:01.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Ô tô, xe máy tranh làn đường ở TP.HCM: 'Lấn qua lấn lại kẹt cứng ngắc'",
+      "description": "Dù đã có biển phân làn đường, ô tô và xe máy vẫn chen lấn để giành đi trước vào giờ cao điểm ở trung tâm TP.HCM, khiến việc lưu thông càng thêm khó khăn.",
+      "link": "https://thanhnien.vn/o-to-xe-may-tranh-lan-duong-o-tphcm-lan-qua-lan-lai-ket-cung-ngac-185261231104244079.htm",
+      "source": "Thanh Niên",
+      "categoryId": "ket_xe",
+      "categoryName": "Kẹt xe / Ùn tắc",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "kẹt cứng",
+        "lưu thông"
+      ],
+      "publishedAt": "2026-12-31T05:12:00.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Cao tốc La Sơn - Hòa Liên tiếp tục cấm xe khách từ 9 chỗ và xe tải từ 6 trục",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY20zZndrTlQzTWNnMnBmcnpVWGVNV3pkNkVYNlpjWnhnN1R4dFZlX2FvaVc4MW5VMzBRdV9md21KOUhyQVZpckk4TGNPaUZnRnBRU3JOWDFWaHdRU1lVdU5lREg1SWJFTklUczlLLVB1azVMUXU0dF9tZnY4cmlFV0NWWW5IUEwya1d5RWVhcVVRTnhhRzJjRG80MVRGYWk5TkJYU0lyWktVU3lsV3hN?oc=5",
+      "source": "Báo Công An Đà Nẵng",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Quảng Trị",
+      "matchedKeywords": [
+        "cấm xe",
+        "cấm xe khách"
+      ],
+      "publishedAt": "2026-12-31T05:12:00.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Vụ nữ sinh tử vong ở Vĩnh Long: Gia đình bị hại đề nghị hủy án sơ thẩm",
+      "description": "(Dân trí) - Tại phiên tòa phúc thẩm vụ nữ sinh 14 tuổi bị cán tử vong ở Vĩnh Long, bị cáo Nguyễn Văn Bảo Trung liên tục trả lời “không biết”, trong khi gia đình bị hại đề nghị hủy án sơ thẩm để điều tra lại.",
+      "link": "https://dantri.com.vn/phap-luat/vu-nu-sinh-tu-vong-o-vinh-long-gia-dinh-bi-hai-de-nghi-huy-an-so-tham-20261231085806396.htm",
+      "source": "Dân Trí",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Vĩnh Long",
+      "matchedKeywords": [
+        "cán tử vong"
+      ],
+      "publishedAt": "2026-12-31T05:04:37.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Hà Nội: Hơn 800 kỹ sư, công nhân thi công xuyên Tết trên công trường cầu Trần Hưng Đạo",
+      "description": "Giữa những ngày nghỉ Tết Dương lịch 2027, công trường cầu Trần Hưng Đạo vẫn rộn ràng nhịp thi công. Hơn 800 cán bộ, kỹ sư, công nhân chia ca, bám công trường xuyên lễ, tranh thủ từng ngày đẩy nhanh tiến độ công trình.",
+      "link": "https://baoxaydung.vn/ha-noi-hon-800-ky-su-cong-nhan-thi-cong-xuyen-tet-tren-cong-truong-cau-tran-hung-dao-192261231115527747.htm",
+      "source": "Báo Xây Dựng (Giao thông)",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2026-12-31T05:03:00.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "TPHCM cấm xe, tạm ngưng lưu thông nhiều tuyến đường",
+      "description": "TPHCM sẽ cấm xe và tạm ngưng lưu thông nhiều tuyến đường khu vực trung tâm, phường Bình Dương và Bà Rịa – Vũng Tàu để phục vụ biểu diễn nghệ thuật, bắn pháo hoa chào năm mới 2027.",
+      "link": "https://vietnamnet.vn/tphcm-cam-xe-tam-ngung-hang-loat-tuyen-duong-de-don-nam-moi-2027-2590262.html",
+      "source": "VietNamNet",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "TP.HCM, Bà Rịa - Vũng Tàu, Bình Dương",
+      "matchedKeywords": [
+        "cấm xe",
+        "tạm ngưng lưu thông",
+        "ngưng lưu thông",
+        "lưu thông"
+      ],
+      "publishedAt": "2026-12-31T04:59:39.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "TP.HCM cấm xe đường Nguyễn Huệ, Lê Lợi từ 14h ngày 31/12 đón năm mới 2027",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNXBRb2NvOTBTcWlfX2RzUzJYZTRRSmt5WlNrZS1kd1N5RjhDT2JDSWVqSTBhZFVCMl9WX2JNdXRhdW55ai05TG5lVHI4QUlIemtQaDlZaEpxWHhBa0o3WEpUdVZRTG5hQUdkb05YYTRjRzNGU1JYdWZGcmRhNEtFajJRVUlpV1Y0NnRFUVlRUkZ5WVF0aHFFT1FQSkhTa0pqRnNsUkp2MllBT2xJ?oc=5",
+      "source": "VOV.VN",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "cấm xe"
+      ],
+      "publishedAt": "2026-12-31T04:56:48.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Vành đai 3 TPHCM thông xe 17km, lượng xe lưu thông vẫn thưa thớt",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUVJoSVBmY3NZMlB5UVZFWW92YlR1MWlTV2Jtck9USm9yOGU2SXlkYkI2ZGV4ODdmdVRGTnc3ektyZmFsa21ncDdlOUdJeTdwS0ZFUVVINDlnRE53T2o4T1RHNHh3NWhSUzMzQ0VCUG13Q3BnVXViYXowSVpFSGl3Qm0yRjduczF2Zk93S2tkNk11SFJxaEJ2Sm92YVZsUzhGOWN3?oc=5",
+      "source": "Laodong.vn",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [
+        "Thi công / Hạ tầng"
+      ],
+      "location": "TP.HCM, Hà Nội",
+      "matchedKeywords": [
+        "lưu thông",
+        "thông xe"
+      ],
+      "publishedAt": "2026-12-31T04:53:22.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "TP.HCM cấm xe trên hai đoạn Nguyễn Huệ, Lê Lợi từ 14h hôm nay",
+      "description": "Để phục vụ chương trình đón năm mới và bắn pháo hoa, TP.HCM cấm xe trên nhiều đoạn đường khác ở trung tâm, trong đó có hai đoạn trên đường Nguyễn Huệ và Lê Lợi từ 14h hôm nay.",
+      "link": "https://znews.vn/tphcm-cam-xe-tren-hai-doan-nguyen-hue-le-loi-tu-14h-hom-nay-post1707194.html",
+      "source": "Znews",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "cấm xe"
+      ],
+      "publishedAt": "2026-12-31T04:51:54.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Lưu ngay lịch cấm đường tối nay ở TP.HCM để đi chơi giao thừa né kẹt xe",
+      "description": "Từ chiều và tối nay (31.12), nhiều tuyến đường trung tâm TP.HCM cùng các khu vực ở Bình Dương, Bà Rịa - Vũng Tàu cũ sẽ cấm xe phục vụ chương trình biểu diễn nghệ thuật và bắn pháo hoa đón năm mới 2027. Người dân cần nắm rõ khung giờ và lộ trình tránh để di chuyển thuận lợi.",
+      "link": "https://thanhnien.vn/luu-ngay-lich-cam-duong-toi-nay-o-tphcm-de-di-choi-giao-thua-ne-ket-xe-185261231113721792.htm",
+      "source": "Thanh Niên",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [
+        "Kẹt xe / Ùn tắc"
+      ],
+      "location": "TP.HCM, Bà Rịa - Vũng Tàu, Bình Dương",
+      "matchedKeywords": [
+        "kẹt xe",
+        "cấm đường",
+        "cấm xe"
+      ],
+      "publishedAt": "2026-12-31T04:45:00.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Cấm xe trên nhiều tuyến đường ở trung tâm TPHCM từ chiều nay",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbWR4UlhPU2NLOHJmNVBBaEt4YmZNbVF1cTJnVEpJWDN6dVlyOERBZmhHZ3JLenpSSnJxTXc5UEJ1UHp2eWRfblR2TjNOQThoYmtnWGc4LXBBcnpqQXpNNndxaXEwS1VpcXUyNVAzb2oyUURFNWItN2Mxc2x0ZlVGQ2lOSUVOSDBzSUxCOW4tYjFJcHhIQ1BlbUpnTlJwTkU?oc=5",
+      "source": "Laodong.vn",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "cấm xe"
+      ],
+      "publishedAt": "2026-12-31T04:42:36.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Lâm Đồng phân luồng giao thông phục vụ Bế mạc Festival Hoa và Tết Dương lịch 2027",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNi0xRVhaU1hsdU5aTExwRGJRZDVMVVd1UWpTR1l0dHVHR3JlTzhyMmNRMEVlTVdvczBLLThSTHQtN1hiZ2xSYVZJZ3BHN0t2S0MzUjZpdko3VmJ5QU5pTFRMQlBSVmduNW13S2ZOSzRzQnFFYldXTXdZRVltemRma3BBdmprXzNkNTV6OGNzRlNtakNCS29uRDJDMEV6enFnYkFIOU9fRGVzR2pTWUh0WExQaUFvdw?oc=5",
+      "source": "Báo Lâm Đồng",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Lâm Đồng",
+      "matchedKeywords": [
+        "phân luồng giao thông",
+        "phân luồng"
+      ],
+      "publishedAt": "2026-12-31T04:40:01.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Hà Nội: Cấm xe máy công nghệ chạy xăng vào Vùng phát thải thấp từ 1/1/2027",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX0djRnk5bkZ3S1RtMEtDYnQtWHBNV2FUODJQbVpyaEx2QVJVa2M0OTFreEQyemR3TzNaMlNabFJhTElLU2RFWmF1empHdzlVNG1IQkJFamwzWEU4OXZTTkFiZEFONm1mUUpjbHYzeDdUM2JOaFUxektNaUtscDVzZ094VUdoYmttVmNsTFZ2a054aVVaN1ZRZDdHcy1iQ0pVRjdBTnkxVTl6aWsyOWp6NA?oc=5",
+      "source": "VTV.vn",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "cấm xe",
+        "cấm xe máy"
+      ],
+      "publishedAt": "2026-12-31T04:38:00.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "TPHCM cấm nhiều tuyến đường từ 14h để đón năm mới 2027",
+      "description": "Từ 14h ngày 31/12, nhiều tuyến đường tại trung tâm TPHCM sẽ bị cấm, tạm ngưng lưu thông để phục vụ chương trình biểu diễn nghệ thuật và bắn pháo hoa chào năm mới 2027. Công an TPHCM truy xét 15 đối tượng liên quan vụ đánh người trên đường Dương Đình Hội TPHCM: Triệt phá đường dây tuồn hơn 100 kg thịt bò giả mỗi ngày ra thị trường VIDEO: Xe máy bốc cháy trơ khung trên cầu vượt sân bay Tân Sơn Nhất TPHCM: Bắt 2 đối tượng mang hung khí 'dạo phố', ném vỏ chai bia vào lực lượng chức năng Kho phế liệu cháy ngùn ngụt trong khu dân cư ở TPHCM",
+      "link": "https://tienphong.vn/tphcm-cam-nhieu-tuyen-duong-tu-14h-de-don-nam-moi-2027-post1907959.tpo",
+      "source": "Tiền Phong",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "tạm ngưng lưu thông",
+        "ngưng lưu thông",
+        "lưu thông"
+      ],
+      "publishedAt": "2026-12-31T04:37:14.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "TP.HCM cấm đường nhiều khu vực phục vụ chương trình biểu diễn và bắn pháo hoa đón năm mới 2027",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY2drc28zTFhBV2RJTjd1ZkVINHplUWZwVHU4MWpCQWtlUU45akZJeVNZNTNKNFlXX2hENG9rUEZGNGtRdVFSZkMybTFnR1YzR3FVWWtCYVRZLTBSMHZmTTVOd0hmRUhKWXk0M1dQVWYwd2lxcVRVdlFaX1R3UUF1eDVtV3NjOVlHaHVudVFScWFqWkhCOXprRDdadlBrUWNuYnpUUlZ2QUR6bWNWb2NkQldsbVdhRHFlcjdMT0pVNWFFOTJFV09VR1dRMUNnclNoU29SNnZB?oc=5",
+      "source": "VOV Giao Thông",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "cấm đường"
+      ],
+      "publishedAt": "2026-12-31T04:36:00.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Bên trong nhà ga phượng hoàng đón APEC: Lột xác ngoạn mục sau hơn một năm thi công",
+      "description": "Những mảng trần uốn cong gợi rừng nhiệt đới và biển đảo, kiosk nhận diện khuôn mặt, dây chuyền hành lý dài hơn 8 km đang chạy thử: bên trong nhà ga T2 sân bay Phú Quốc, diện mạo một cửa ngõ hàng không hiện đại đã hiện rõ.",
+      "link": "https://thanhnien.vn/ben-trong-nha-ga-phuong-hoang-don-apec-lot-xac-ngoan-muc-sau-hon-mot-nam-thi-cong-185261231111859548.htm",
+      "source": "Thanh Niên",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Kiên Giang",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2026-12-31T04:26:00.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Viện KSND đề nghị y án sơ thẩm tài xế tông nữ sinh Vĩnh Long tử vong",
+      "description": "TAND tỉnh Vĩnh Long mở phiên tòa phúc thẩm xét xử bị cáo Nguyễn Văn Bảo Trung, là tài xế gây tai nạn giao thông khiến nữ sinh Vĩnh Long tử vong hơn 2 năm trước.",
+      "link": "https://thanhnien.vn/vien-ksnd-de-nghi-y-an-so-tham-tai-xe-tong-nu-sinh-vinh-long-tu-vong-185261230145106803.htm",
+      "source": "Thanh Niên",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Vĩnh Long",
+      "matchedKeywords": [
+        "tai nạn giao thông",
+        "gây tai nạn"
+      ],
+      "publishedAt": "2026-12-31T04:22:00.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Cần Thơ yêu cầu tăng ca, thi công ban đêm để đẩy nhanh tiến độ dự án Quốc lộ 91",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWTZFMVR0WVExTzZxdWxyUFF4RGRHa0RsdEpOTUFaazNWUmJsc0l5S2lMNFRFQlo5TW1ienBqVXNFcFBOLU1VUzlkUzlMUnN0dUFIbURpVVFXNml3cmRUUlJ1SWpyazZqLWhoZkVoc1ZLUWxsNEMxMTZwTGdhN1ZFWFdLOVJMblY3YzkwVWVya3MwbkdLWjFWRlZZcWVxTEItSnU4VFFySjRPT3dqU3pDSUdwc3FRc2M?oc=5",
+      "source": "Laodong.vn",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Cần Thơ",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2026-12-31T04:21:04.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Lạng Sơn sơ tán dân, xử lý điểm sạt lở",
+      "description": "Chính quyền tại tỉnh Lạng Sơn đang tổ chức di dời tạm thời các hộ dân sống dưới chân khu vực sạt lở đá trên Quốc lộ 279 tại xã Chi Lăng để phục vụ thi công xử lý nguy cơ đá lăn, đá rơi. Công trình dự kiến hoàn thành trước Tết Nguyên đán 2027. Bổ nhiệm Phó Trưởng Ban Tổ chức Tỉnh ủy Lạng Sơn Lạng Sơn: Tìm thấy người đàn ông đi lạc trong rừng nhiều ngày sau cú ngã xe Lạng Sơn phân công, điều động 15 cán bộ chủ chốt cấp xã",
+      "link": "https://tienphong.vn/lang-son-so-tan-dan-xu-ly-diem-sat-lo-post1907901.tpo",
+      "source": "Tiền Phong",
+      "categoryId": "ngap_lut",
+      "categoryName": "Lũ lụt / Ngập nước / Sạt lở",
+      "secondaryCategories": [],
+      "location": "Lạng Sơn",
+      "matchedKeywords": [
+        "thi công",
+        "sạt lở"
+      ],
+      "publishedAt": "2026-12-31T04:11:59.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "VKS đề nghị giữ nguyên mức án với tài xế tông nữ sinh tử vong ở Vĩnh Long",
+      "description": "Tại phiên tòa phúc thẩm vụ tài xế tông tử vong nữ sinh ở Vĩnh Long, đại diện VKS đề nghị không chấp nhận kháng cáo của bị cáo và gia đình bị hại, giữ nguyên bản án sơ thẩm.",
+      "link": "https://vietnamnet.vn/de-nghi-giu-nguyen-an-voi-tai-xe-tong-nu-sinh-tu-vong-o-vinh-long-2590203.html",
+      "source": "VietNamNet",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Vĩnh Long",
+      "matchedKeywords": [
+        "tông tử vong"
+      ],
+      "publishedAt": "2026-12-31T04:01:35.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Cienco8 dồn lực, chia nhiều mũi thi công, đẩy tiến độ cao tốc Quy Nhơn - Pleiku",
+      "description": "Dù mặt bằng chưa được bàn giao đồng bộ, nguồn vật liệu đặc thù còn chờ cấp phép, Cienco8 đã chủ động chia nhiều mũi thi công trên tuyến cao tốc Quy Nhơn - Pleiku, huy động nhân lực, thiết bị để tăng tốc ngay từ những ngày đầu triển khai.",
+      "link": "https://baoxaydung.vn/cienco8-don-luc-chia-nhieu-mui-thi-cong-day-tien-do-cao-toc-quy-nhon-pleiku-192261231103106825.htm",
+      "source": "Báo Xây Dựng (Giao thông)",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Bình Định, Gia Lai",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2026-12-31T03:53:00.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Phương án tổ chức, phân luồng giao thông tại Vùng phát thải thấp Hà Nội từ 1.1.2027",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNTM1WENETVd4LTNxQWJLZl80dFBqcnJValMxZUxPRkxNSE5NbElkd2t3MUdySVphODhzWWhDaWFrdHZ4Y0NkVzBFWGVETWxlUmhQczQwbWFhQlV6cndVcm1URW1WbTZBNzNHMWdCczdpUThzbW5ST3QzMjFvYTZWSUZDLWhzaFJBSjYxRXB5M1A2a1JTR3lNMDBFczQyQlJFOHlrdDhvaUd4OHQ3WFdnWG9jTTJiQ3U1R0tHbDNxd1A?oc=5",
+      "source": "Laodong.vn",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "phân luồng giao thông",
+        "phân luồng"
+      ],
+      "publishedAt": "2026-12-31T03:46:19.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Sớm nâng cấp đường giao thông tuyến chính ấp Trường Thọ",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3N1SlN5cmJGU2xrZVVMQ2tkLU1LQjdFS2lmMXkySXJicmVTU1dBWTc1eVZCRmt4S1h6Xzl5RkcwWkJHZ0tkdEJna1VxRWIzTUVwQnVMRnVQXzZMT2I1SFktdjRVTGd2MzBSWWFpVUh5YkpfZFZrLXhZcHhXSTVXTHpCcUNuaTlKenFTV2NLZU44N3NOVlppbw?oc=5",
+      "source": "Báo Cần Thơ",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Cần Thơ",
+      "matchedKeywords": [
+        "nâng cấp"
+      ],
+      "publishedAt": "2026-12-31T03:42:00.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "CSGT TPHCM trực 24/24 ở cửa ngõ, chặn ùn tắc dịp Tết Dương lịch 2027",
+      "description": "Áp lực giao thông tại TPHCM dự báo dồn mạnh vào chiều 31/12/2026 và ngày 3/1/2027. Lực lượng CSGT thành phố ứng trực 24/24 tại các cửa ngõ, phối hợp điều tiết liên vùng, trong khi các bến xe cam kết giữ nguyên giá vé và bố trí xe dự phòng giải tỏa khách. CSGT cảnh báo 'nóng' hiểm họa tai nạn đường sắt tại TPHCM Các cửa ngõ ra vào TPHCM kẹt cứng, CSGT khuyến cáo lộ trình thay thế Giới trẻ TPHCM check-in xuyên đêm Giáng sinh, CSGT mướt mồ hôi điều tiết",
+      "link": "https://tienphong.vn/csgt-tphcm-truc-2424-o-cua-ngo-chan-un-tac-dip-tet-duong-lich-2027-post1907899.tpo",
+      "source": "Tiền Phong",
+      "categoryId": "ket_xe",
+      "categoryName": "Kẹt xe / Ùn tắc",
+      "secondaryCategories": [
+        "Cấm đường / Phân luồng"
+      ],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "kẹt cứng",
+        "ùn tắc",
+        "lộ trình thay thế"
+      ],
+      "publishedAt": "2026-12-31T03:28:30.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Cao tốc đông nghịt xe ngày Tết, làm sao giữ khoảng cách an toàn?",
+      "description": "Dịp lễ Tết, lưu lượng phương tiện tăng cao, các xe liên tục chuyển làn, chen vào khoảng trống khiến việc giữ khoảng cách an toàn trên cao tốc trở thành nỗi lo của nhiều tài xế.",
+      "link": "https://vietnamnet.vn/cao-toc-dong-nghit-xe-ngay-tet-lam-sao-giu-khoang-cach-an-toan-2590181.html",
+      "source": "VietNamNet",
+      "categoryId": "ket_xe",
+      "categoryName": "Kẹt xe / Ùn tắc",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "đông nghịt xe"
+      ],
+      "publishedAt": "2026-12-31T03:23:47.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Lâm Đồng: Đèo D’Ran khôi phục lưu thông sau hơn 1 năm khắc phục sạt lở",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa191Y3EyRnJkNVcyeThsMXk2NXJIR1BTckZmMXpBeUNoaElLQWdpbklrZ2ZKdGdZSHJyTkxnQWlHWkNMUTBrWk9Rc3lFZHNwZG10dGNraklQS3JTVGpUQjVyU19lMkRHTURpNUhMc2Vnd3NFbGtobkp2TUEtWjZkaUxXbm9IY0QyM0dIdkVLbXJJLV9QZjVfU0pYV2ZGU1k5OHljV0ZmY2gtQQ?oc=5",
+      "source": "moitruong.net.vn",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [
+        "Lũ lụt / Ngập nước / Sạt lở"
+      ],
+      "location": "Lâm Đồng",
+      "matchedKeywords": [
+        "lưu thông",
+        "sạt lở"
+      ],
+      "publishedAt": "2026-12-31T03:02:01.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Đồng Nai tăng tốc hàng loạt dự án giao thông, mở rộng kết nối sân bay Long Thành",
+      "description": "Đồng Nai đang đồng loạt tăng tốc nhiều dự án giao thông quy mô lớn trên nhiều lĩnh vực gồm đường bộ, đường sắt, hàng không và đường thủy. Mạng lưới hạ tầng từng bước được hoàn thiện, mở rộng kết nối liên vùng và tạo động lực phát triển kinh tế.",
+      "link": "https://baoxaydung.vn/dong-nai-tang-toc-hang-loat-du-an-giao-thong-mo-rong-ket-noi-san-bay-long-thanh-192261231090938137.htm",
+      "source": "Báo Xây Dựng (Giao thông)",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Đồng Nai",
+      "matchedKeywords": [
+        "dự án giao thông"
+      ],
+      "publishedAt": "2026-12-31T02:59:00.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Sếp Grab nói gì về việc Hà Nội cấm xe ôm công nghệ chạy xăng từ 2027?",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd0J1SlNOTWN6TG5laWpkeWVDeFg2TlNHRlBJZjN6THVmS3czTEFOYTRzZE9yY2t1SGYzSlNGOWtETklScG5aR2xPWl9ZQWlwS3NKQ0kzUEtTLVRURE1HTzU4c0dDSFJTd0hvbFgxV1d0VGpYUDMwNHN3eTZsTXk1a1Y2OHBNZnZYTDJ2TlE2Yl9jSG9BWnQwNHpiQzFISGRVLS1YVA?oc=5",
+      "source": "Znews",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "cấm xe"
+      ],
+      "publishedAt": "2026-12-31T02:53:49.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Lâm Đồng đề xuất gần 1.936 tỷ đồng chống ngập cho trung tâm Đà Lạt",
+      "description": "(Dân trí) - Trung tâm Đà Lạt hiện có 25 điểm ngập úng cục bộ mỗi khi mưa lớn. Ngành chức năng Lâm Đồng vừa đề xuất đầu tư 12 công trình chống ngập trong giai đoạn 2026-2035 để giải quyết tình trạng này.",
+      "link": "https://dantri.com.vn/thoi-su/lam-dong-de-xuat-gan-1936-ty-dong-chong-ngap-cho-trung-tam-da-lat-20261230211344287.htm",
+      "source": "Dân Trí",
+      "categoryId": "ngap_lut",
+      "categoryName": "Lũ lụt / Ngập nước / Sạt lở",
+      "secondaryCategories": [],
+      "location": "Lâm Đồng",
+      "matchedKeywords": [
+        "ngập úng"
+      ],
+      "publishedAt": "2026-12-31T02:28:01.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Diện mạo khác biệt của tuyến đường từng là 'điểm nóng kẹt xe' ở TPHCM",
+      "description": "Sau gần hai năm thi công, dự án nâng cấp, mở rộng đường Nguyễn Thị Định, đoạn từ cầu Giồng Ông Tố đến cầu Mỹ Thủy (phường Cát Lái) với tổng vốn đầu tư 2.075 tỷ đồng về đích. Tuyến đường huyết mạch từng là điểm nóng về kẹt xe ở cửa ngõ phía Đông TPHCM nay rộng thênh thang với 6 làn xe và càng thêm rực rỡ khi được trang hoàng cờ hoa đón năm mới 2027. TPHCM: Đường Nguyễn Thị Định rộng 6 làn xe, đầu tư hơn 2.000 tỷ đồng sắp về đích Những hộ dân tiên phong đập nhà để mở rộng ‘cung đường tử thần’ cửa ngõ phía đông TP.HCM Vỉa hè đường Tố Hữu trước phương án mở rộng mặt đường",
+      "link": "https://tienphong.vn/dien-mao-khac-biet-cua-tuyen-duong-tung-la-diem-nong-ket-xe-o-tphcm-post1907796.tpo",
+      "source": "Tiền Phong",
+      "categoryId": "ket_xe",
+      "categoryName": "Kẹt xe / Ùn tắc",
+      "secondaryCategories": [
+        "Thi công / Hạ tầng"
+      ],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "kẹt xe",
+        "mở rộng đường",
+        "thi công",
+        "nâng cấp"
+      ],
+      "publishedAt": "2026-12-31T02:16:39.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Hà Nội: Sóc Sơn công bố phương án cấm đường, điểm gửi xe phục vụ Countdown 2027",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeDdDSFZXOXFDN19KOE8wUFAtNng3a3IwQ1VxZWFGbmU0X3RDNjFXM2FPQzhxM2FFVmplSnJmSE5vcGFwVDdOcG5qeDZIdUJHVnI0Nkx2TVZYNnlrcjdfRmxzd3RNRDQ1czlvQnVBSDY2aDFmUVAxcThNUWVhakVPS0ZYWG5NNjZ6aXliek1YZFRqbmxGeDg3X2Y3UG15cTRMQTFlQW4yay00TzNTaGEyQ3BkZU95YkE3ZlE?oc=5",
+      "source": "Pháp Luật Plus",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "cấm đường"
+      ],
+      "publishedAt": "2026-12-31T02:13:00.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "TPHCM sương mù như Đà Lạt trong buổi sáng cuối năm 2026",
+      "description": "Sáng 31/12, sương mù dày bao phủ nhiều khu vực tại TPHCM, nhiều tòa nhà cao tầng gần như mờ hẳn từ khoảng cách 1 km. Cùng thời điểm, nồng độ bụi mịn PM2.5 tại nhiều điểm đo ở mức cao. Sương mù bao phủ TPHCM, bụi mịn nhiều nơi vượt ngưỡng an toàn Bốn cây cầu bắc qua sông Hồng ẩn hiện trong sương mù Người Hà Nội chật vật đi giữa màn sương mù, tắc đường và ô nhiễm",
+      "link": "https://tienphong.vn/tphcm-suong-mu-nhu-da-lat-trong-buoi-sang-cuoi-nam-2026-post1907874.tpo",
+      "source": "Tiền Phong",
+      "categoryId": "ket_xe",
+      "categoryName": "Kẹt xe / Ùn tắc",
+      "secondaryCategories": [],
+      "location": "TP.HCM, Hà Nội, Lâm Đồng",
+      "matchedKeywords": [
+        "tắc đường"
+      ],
+      "publishedAt": "2026-12-31T02:04:54.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Phương án đi lại khi Hà Nội cấm xe máy công nghệ chạy xăng từ 1.1.2027",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaktNX0lNZVdWQ3NCMGVfYWxZbVBVQS1TVFhFR0FLOHVlMkVTMGNPMDd1Rk55MGRqQzBTRGo4SDJILXU0RnhuV05oaTdGVlJhXzQyX1hQb1FEcDZvQ3RDc2syTG9YQ0MtNmVBYmtoSXRkeUNWMVYxaFZnTzF0NmtheFFFOFZtMF94WlNhVUZxS2ZCdjIyeFhTWjE0R2pjWFpROUZPOVJTcnNvUHM?oc=5",
+      "source": "Laodong.vn",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "cấm xe",
+        "cấm xe máy"
+      ],
+      "publishedAt": "2026-12-31T01:58:59.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Gia đình tài xế tông tử vong nữ sinh ở Vĩnh Long đề nghị không chụp hình bị cáo",
+      "description": "Tại phiên tòa phúc thẩm vụ nữ sinh tử vong ở Vĩnh Long, thư ký thông báo gia đình bị cáo Nguyễn Văn Bảo Trung đề nghị báo chí không chụp ảnh bị cáo và người thân trong quá trình xét xử.",
+      "link": "https://vietnamnet.vn/gia-dinh-tai-xe-tong-tu-vong-nu-sinh-o-vinh-long-de-nghi-khong-chup-hinh-2590117.html",
+      "source": "VietNamNet",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Vĩnh Long",
+      "matchedKeywords": [
+        "tông tử vong"
+      ],
+      "publishedAt": "2026-12-31T01:51:09.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Phân luồng giao thông phục vụ chương trình Countdown chào năm mới",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcjI3cEpPT1RsZ3I5eEhxOWNHN3pjTEdRdk13allDajNQc3hBRU5ZMHUtcUZacjRRWkN0c3dnRHhaTk13WTNqQjRfZXNyb2VJUnlhaWNWWjRDcVFzV3FkV1lpUDY1aGZOQmRrb2VWTXVTZGRKQ0NYU3dOMno0bG51SnItMHpCUjJGTV9RcUpycm1kMUFKNE5Md2FjQ2JqZDJRcG9VNVRxb0FJdE56YmpXVDVQQk90TlJLOHlORjRzdkNzVWtUVmfSAVZBVV95cUxQV0dhMWVOZ0NSaXJDWDBUQ1d0Uk5YdERWTy1Vd2ltcVlZSkxxRTAzWktsSURZaVk2RjVGeWtaRjZ2MmFIcFI5b3hWSzBWbUswelFDd2ttUQ?oc=5",
+      "source": "HueNgayNay",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "phân luồng giao thông",
+        "phân luồng"
+      ],
+      "publishedAt": "2026-12-31T01:51:00.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Lâm Đồng: Khắc phục điểm sạt lở trên quốc lộ 28",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHBKek1Ib3ZIaEpuNXBZLUk3YXJDQ3c0dXZqT2RZR01wUEtBX2ZCMGp4Y3g1ZGV4eElHZEZNdTNjUmRWaUJuSEhiXzZMWjhpelU0Qms4OGNZMWI4Yk9xME5YR0x5dkJCWkM0bXpTVnR3MVlOSUZjcnVaN3lLLTRYYUFRT19iTUhDNl9vdjlSNDk?oc=5",
+      "source": "Báo Sài Gòn Đầu Tư Tài Chính",
+      "categoryId": "ngap_lut",
+      "categoryName": "Lũ lụt / Ngập nước / Sạt lở",
+      "secondaryCategories": [],
+      "location": "Lâm Đồng",
+      "matchedKeywords": [
+        "sạt lở"
+      ],
+      "publishedAt": "2026-12-31T01:25:01.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Bụi mịn bao phủ TPHCM ngày cuối năm, nhiều nơi vượt ngưỡng an toàn",
+      "description": "Sáng 31/12, nhiều khu vực tại TPHCM chìm trong lớp sương mù dày, che khuất các tòa nhà cao tầng, khiến tầm nhìn bị hạn chế. Cùng thời điểm, chỉ số bụi mịn PM2.5 tại một số điểm đo ở thành phố ghi nhận mức cao. Bản tin Thời tiết Hà Nội (2 - 3/12): Sương mù bao phủ, nắng ấm vẫn vắng bóng Người Hà Nội chật vật đi giữa màn sương mù, tắc đường và ô nhiễm Miền Bắc mưa nhỏ, sương mù đến bao giờ?",
+      "link": "https://tienphong.vn/bui-min-bao-phu-tphcm-ngay-cuoi-nam-nhieu-noi-vuot-nguong-an-toan-post1907866.tpo",
+      "source": "Tiền Phong",
+      "categoryId": "ket_xe",
+      "categoryName": "Kẹt xe / Ùn tắc",
+      "secondaryCategories": [],
+      "location": "TP.HCM, Hà Nội",
+      "matchedKeywords": [
+        "tắc đường"
+      ],
+      "publishedAt": "2026-12-31T01:24:11.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Gia Lai: Đẩy nhanh tiến độ sửa chữa quốc lộ 25, hoàn thành thảm nhựa trước tết Nguyên đán",
+      "description": "Ngày 30/12, ông Đỗ Lê Sơn, Phó giám đốc Ban Bảo trì đường bộ (Sở Xây dựng Gia Lai) cho biết, đơn vị này đang đôn đốc đẩy tiến độ dự án sửa chữa, nâng cấp mặt đường tại QL25 đoạn qua tỉnh Gia Lai.",
+      "link": "https://baoxaydung.vn/gia-lai-day-nhanh-tien-do-sua-chua-quoc-lo-25-hoan-thanh-tham-nhua-truoc-tet-nguyen-dan-192261230215937555.htm",
+      "source": "Báo Xây Dựng (ATGT)",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Gia Lai",
+      "matchedKeywords": [
+        "sửa chữa quốc lộ",
+        "sửa chữa",
+        "nâng cấp",
+        "bảo trì"
+      ],
+      "publishedAt": "2026-12-31T01:23:00.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Từ 1-1-2027: Cấm xe máy công nghệ chạy xăng và xe tải từ 3,5 tấn diesel vào Vùng phát thải thấp",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWEVWYzdhTjJNRUlZaFA2MDNCYjg3NkRwR290RmhnNlZ2VnJVSzF5WjMxSDV3eTBTY3Vqd1NaWURFUkdKN1VCb1pZVVJLWEtzaGRUS2JOZXA1aUtOSi1ab2IwZTlYb3Y0QUpxY2F0NGVKTDRtdXpNcEFHUDQyZnpkVWFIV3JhcnJLa0VhdUtoa0RycTFQM2JlRkpZZ1pqcFgycGY3SThXTFdJSGJqVWVyblBmXzRFbExVU0hpa21iSlZMZ2tBSlZ6Y2VCTXI?oc=5",
+      "source": "Báo Điện tử An ninh Thủ đô",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "cấm xe",
+        "cấm xe máy"
+      ],
+      "publishedAt": "2026-12-31T01:09:42.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Kẹt xe thường xuyên tại cầu ở Cần Thơ, người dân lo ùn tắc nghiêm trọng dịp Tết",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQUdZQmtMUnNJLS1Obkk0RnU5a1VPVGZmTFVUOU12MHlGVktadlliMVNFdG1sMlpNWFdBb1hyS0ZYNGk0Y0JRU1BqYWJKSnNSaXlwVlRMclIyM0FKQXREejBaXzB1WDNMSkxTMlNONkdyMFN1UHoyenR4aDVZLTNVa3NYM3B6cjhsQkpnSjh3WEpFRm1pdnZSMWtnZW4zZEtrdTBLOTFFUEJscE9JU2F5dTJLbXpuczg?oc=5",
+      "source": "Laodong.vn",
+      "categoryId": "ket_xe",
+      "categoryName": "Kẹt xe / Ùn tắc",
+      "secondaryCategories": [],
+      "location": "Cần Thơ",
+      "matchedKeywords": [
+        "kẹt xe",
+        "ùn tắc nghiêm trọng",
+        "ùn tắc"
+      ],
+      "publishedAt": "2026-12-31T00:59:13.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Cầu Tây Giang hồi sinh nhịp thi công, quyết tâm về đích đúng hẹn",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORk82RHVTRksxTVhDa0pYOUpDUzZjemIwY2Z3SmdsWUlSOXNqMnZRTlFoUV9ya2RsRHZKZEFaaUtkY1psZjdEei1iLS1aTjFWWnZpQ0NJd2s1WTN3RzZKMjJBTVBGUnoyMnB5Q0ZWR2JHY2lHSlhweFJnTGo4Z0ttX09qNDU5Y3g3b2tfcFptOVpBRTZKUVNxZU53ZjRaT0FR?oc=5",
+      "source": "Báo Công An Đà Nẵng",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Đà Nẵng",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2026-12-31T00:50:00.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
     {
       "title": "Hà Nội đã xử lý 44/51 điểm thường xuyên ùn tắc giao thông",
       "description": "",
@@ -3324,6 +4118,22 @@
       "isGoogleNews": false
     },
     {
+      "title": "Hạ tầng giao thông kết nối trong “dòng chảy” Hợp tác Mekong-Lan Thương",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZU9uOUtUZlJSLUtJU2lxcTk0dktCMk1NbkVWZVJYYmVNWTJGU0pDMndSZ1BxNWZaWWloQ2hDRVJWaE9LWF8waUZQQ183VkRfWm44bjdjOU1faHd1eFRWRTNqeUoyVEVfdGZ4YWFZenk0QUN2RzVseV9kM3h3OC1sdjczZ0o1UVd0ejBQcGhkb3dhNHVTUzRMM25GQmdVQ1RydEJJcmdzVjgzWXJNQVA0bg?oc=5",
+      "source": "Vietnam+ (VietnamPlus)",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "hạ tầng giao thông"
+      ],
+      "publishedAt": "2026-12-28T07:37:14.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
       "title": "Hai cô gái đi xe máy tử vong sau va chạm với xe khách trên quốc lộ",
       "description": "Tai nạn giữa xe khách giường nằm và xe máy trên quốc lộ 20, qua xã Hòa Ninh (Lâm Đồng), khiến hai người đi xe máy tử vong.",
       "link": "https://vietnamnet.vn/hai-co-gai-di-xe-may-tu-vong-sau-va-cham-voi-xe-khach-2584222.html",
@@ -5369,6 +6179,22 @@
       "isGoogleNews": true
     },
     {
+      "title": "Gia Lai: Đẩy mạnh “phạt nguội”, tai nạn giao thông giảm sâu cả 3 tiêu chí",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdmk1MWNQa2Q3ejBBZDJhb203N1BCOEpUY0R2Q0RxTmY4aGpQSUpMbi1WeHd6R0lDV0kxQmx4VlBkbTA3bnk4OTd5dUdIbUFiRGp4VWZHM3o4RkNEaGdwQUVtZENZYUlTdHlISENwR19IQmNMUmVMa1dNeHptVmRlQmkydjNJQVU0Vy1iSU0ybkJUZVZfeDJR?oc=5",
+      "source": "Vietnam.vn",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Gia Lai",
+      "matchedKeywords": [
+        "tai nạn giao thông"
+      ],
+      "publishedAt": "2026-12-25T11:06:49.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
       "title": "Lật xe tải trên Quốc lộ 12 trong đêm, lái xe tử vong",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObWRENmVlVldrX3FXQTliWEtMN05rclpVd2RJRmlDZTRKcnAwamlHN1h5azJjWURtaHB0aGVJNlhYM2lzeFNlamtZdmpaQl82ZHFFR21XUnVYYlJkakpjd3lSYWxwMEJvZDczQnFQaXdxYWpyWmpZSWswcy1FOGJTSVFDSGhqd2dEMnltYXp6b0IzMHM?oc=5",
@@ -5769,6 +6595,22 @@
       "isGoogleNews": true
     },
     {
+      "title": "Tỷ lệ xem 3%... Yuk Sung-jae gặp tai nạn giao thông kết thúc sốc [Nine to Six]",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lMTdPNHJqdTkxc2lXcHZPYkkwdmU2X3c5ZjQwMmIzTGN1NXNsaFlGTFdjRTRoVG00S3dPVlNNWFVGMFhrd0NGTFE3MFNmVk81MmVkaFdpTEpHR1UzVjNFUGJuM3NmTWtKNXAzMVhrZnhad01tOGFj?oc=5",
+      "source": "스타뉴스",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "tai nạn giao thông"
+      ],
+      "publishedAt": "2026-12-24T23:11:46.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
+      "isGoogleNews": true
+    },
+    {
       "title": "Cần sớm khắc phục sạt lở trên đèo Lùng Pa",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVE5JcFFhYUk3Vkh5ZEJvTkJMcVZ3Y0lqR0paRzVzNkR1OGFsTGRZTy1PMzBKeDdQX0UzSmhocnBoVmMtbllrOHRsZ0h0VV9XTm1Sd2U5TDBZNngxWmxuX20wcTRTV2ZjQTRXWXZsdHFwLTFPdW9lV3lZX0VNYXNraGhn?oc=5",
@@ -5983,6 +6825,22 @@
       ],
       "publishedAt": "2026-12-24T09:43:01.000Z",
       "detectedAt": "2026-12-30T10:38:46.264Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Cấm xe ôm công nghệ chạy xăng vào vùng phát thải thấp: Tài xế lo sinh kế",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOTNGUElra3lrQWpYZ2lrUmw3WGcwLWhmeEViZk5WdGdaUkk1TFNSOUdzUHl5VjQxS0lSamV5UUpuajNCQkR1SWNzLXd5VlBDODlvY3g5WHhiQ0Y2Y0lKSlBfM05lU2Y5YVBKMDFhaElqTnNoQmVsZ3FYQVhtYjJKNktJT1pYUDlxWW5lWjFhZkV1TUdsdEpNRGM4TERDTE04ZHlZbEpmeVJEZXQ3NjNYT2NCYVRFOE5vam1ta3pNM1VqVTA?oc=5",
+      "source": "Báo Phụ nữ Việt Nam",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "cấm xe"
+      ],
+      "publishedAt": "2026-12-24T09:27:00.000Z",
+      "detectedAt": "2026-12-31T06:21:25.357Z",
       "isGoogleNews": true
     },
     {
