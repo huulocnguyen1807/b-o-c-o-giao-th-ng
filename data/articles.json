@@ -1,7 +1,108 @@
 {
-  "updatedAt": "2026-12-30T18:39:23.228Z",
-  "total": 386,
+  "updatedAt": "2026-12-31T00:04:33.051Z",
+  "total": 396,
   "articles": [
+    {
+      "title": "Hà Nội đã xử lý 44/51 điểm thường xuyên ùn tắc giao thông",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUlVzSjN5NVp3ZjNaakdUY2hJLWNEQllEYU1SRWQ4Q19GeTg2LXp1ejR0WXZFQXhEQ04tNHVQbVN6bXkyY3I1aVAzRm9sVFhjQzN1ajN3Tko5TmdIZU1DTGdZQTBmRm4wQmZyblE1UDlSekZoUWFQZWkwOHBaU2FvclpYM3N0bVFMaWNJSFB3?oc=5",
+      "source": "Báo Pháp Luật Việt Nam",
+      "categoryId": "ket_xe",
+      "categoryName": "Kẹt xe / Ùn tắc",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "ùn tắc giao thông",
+        "ùn tắc"
+      ],
+      "publishedAt": "2026-12-30T23:57:00.000Z",
+      "detectedAt": "2026-12-31T00:04:24.750Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Lào Cai: Tăng tốc sửa chữa, nâng chất lượng hạ tầng giao thông",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONUJVUnptQUxjb1otakpULVc3c2pJSGk3TjNKcTBra3pubFd3LWtEelF6cmlyUDBSZHRRVm5WVGFyNmY2bm1kb09mMkRQNmhnZmFqbFQ4VWpUeVBHbmsweEpPUGNoaHRyNWJsY2l3UldDTEJIZnE4TW9Oa2ZmLUpXN0F2UDltd0JTVUY2VGc3VWtGUFd6RnZMN3RIZ2Fzdw?oc=5",
+      "source": "Báo Lào Cai điện tử",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Lào Cai",
+      "matchedKeywords": [
+        "sửa chữa",
+        "hạ tầng giao thông"
+      ],
+      "publishedAt": "2026-12-30T23:12:58.000Z",
+      "detectedAt": "2026-12-31T00:04:24.750Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Đà Lạt phân luồng giao thông đêm bế mạc Festival Hoa, đón năm mới",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeXlGX1h5MEZ4c2hYTHgyc3M0NjVCYm9MVkRKOW5UdjFzdThiWjB2ZUJtckdTS0lranRnVXFBSmQtRGE3OUFBOC11dzJIZ2hvY3otMzJvRF9LZFlZc01tVlMxaEJRU1BjMHhTZGNTZ0lJVEkxRDFaemRTQlQ3NnMxODNQZ3JESmRJX3dTRzRYaWZmVWdlMy1YSlh6T3U4VUd0V0UwU0x3aGl5Y1VZQXJZ?oc=5",
+      "source": "Khoa học và Đời sống",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Lâm Đồng",
+      "matchedKeywords": [
+        "phân luồng giao thông",
+        "phân luồng"
+      ],
+      "publishedAt": "2026-12-30T23:08:00.000Z",
+      "detectedAt": "2026-12-31T00:04:24.750Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Toàn cảnh 'siêu dự án' Trục không gian Quốc lộ 1A đang rốt ráo thi công",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNamEwUjkxRUcyVGVkaEtZMlZfN05pOHBkZ1ZWZUQ0YnNPZ29vTmZjOVZpUXYyUjN5WlRVTTEwV0VFZFBJQ0dnX29zS3lIWDJOLTlVMmlZeVMyQ3Bxd0xWN0F5a3FVYlFQTWVQU3Q1MHg1U3M5MHNOdmZQa2c5MHFDalA1OE9LWFl2VW1TMGZQT0g4T1h0NFhhNHhuR2hwc2ozQjJldjZfOVJjZw?oc=5",
+      "source": "Báo Tiền Phong",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2026-12-30T22:45:33.000Z",
+      "detectedAt": "2026-12-31T00:04:24.750Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Đề xuất va chạm nhẹ không báo công an: Tai nạn ở mức nào thì không cần báo?",
+      "description": "Một vết va chạm nhìn bên ngoài có thể rất nhỏ nhưng lại làm hỏng hệ thống cảm biến hoặc các bộ phận kỹ thuật có giá trị lớn. Việc xác định thế nào là tai nạn giao thông nhẹ cần có những tiêu chí pháp lý rõ ràng.",
+      "link": "https://vietnamnet.vn/de-xuat-va-cham-nhe-khong-bao-cong-an-tai-nan-o-muc-nao-la-nhe-2589480.html",
+      "source": "VietNamNet",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "tai nạn giao thông",
+        "va chạm"
+      ],
+      "publishedAt": "2026-12-30T22:00:00.000Z",
+      "detectedAt": "2026-12-31T00:04:24.750Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Diện mạo tuyến đường có vốn hơn 2.000 tỷ đồng, được mở rộng gấp 3 lần",
+      "description": "Sau gần 2 năm thi công, dự án mở rộng đường Nguyễn Thị Định (phường Cát Lái, TPHCM) với vốn hơn 2.000 tỷ đồng đã hoàn tất. Công trình khánh thành vào sáng 31/12.",
+      "link": "https://vietnamnet.vn/dien-mao-tuyen-duong-hon-2-000-ty-dong-truoc-ngay-ve-dich-2589400.html",
+      "source": "VietNamNet",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "mở rộng đường",
+        "thi công"
+      ],
+      "publishedAt": "2026-12-30T22:00:00.000Z",
+      "detectedAt": "2026-12-31T00:04:24.750Z",
+      "isGoogleNews": false
+    },
     {
       "title": "TP.HCM áp dụng loạt điều chỉnh giao thông khu vực Gò Vấp từ ngày mai 31-12",
       "description": "Từ ngày mai 31-12, TP.HCM tổ chức lại một đoạn đường Lê Thị Hồng thành một chiều, cấm rẽ trái vào hẻm 11 Phạm Ngũ Lão trong giờ cao điểm và tháo dỡ một phần dải phân cách trên đường Phan Văn Trị khu vực Gò Vấp.",
@@ -2920,6 +3021,23 @@
       "isGoogleNews": true
     },
     {
+      "title": "Hà Nội mở rộng Quốc lộ 1A: Công trường tăng tốc thi công 3 ca, xuyên Tết",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbERSQ1hINU50alRURDhjdVFpR2hfS3o5dWF5T1pCY1BtQXFZMHkyeC10SGExQXhBd0dnZUJZNDU0VlR4NlVJXzZCQjRiSmIwQVM0cGNyY29sWWthc2VNUWlvWlpGUzQyS1M1elMycEFaS0xkSE9pT0NrQlU0eE04cUl3MEVlQ2dyYUFCcHB6SmVXdlFhMDdzUHZod1NrUQ?oc=5",
+      "source": "Báo Đại Đoàn Kết",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "mở rộng quốc lộ",
+        "thi công"
+      ],
+      "publishedAt": "2026-12-28T11:30:38.000Z",
+      "detectedAt": "2026-12-31T00:04:24.750Z",
+      "isGoogleNews": true
+    },
+    {
       "title": "2 tuyến cao tốc Tân Phú - Bảo Lộc và Bảo Lộc - Liên Khương tăng tốc thi công trước tết",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOejd4Zk1MOVpyMmw4aC0zNzZ1ZzZ4cEFLcWV5b2NvbWFxTkFwblJVMEI2RDl3NDJnVzVYQkdnMXlkaUU0OHBJLTVBSXZzbHZpSTU0azhZcVhnWHFwWHJLaXBGdXNNS1UtSFNDQzFxN003Zlg1VEtfcl9hNDE5RG4ycmJ1TThZbGdrVHVqeUN0ZEFmemdfeFJMdy1hVVlDMV9KelpXWmRQV1k?oc=5",
@@ -3589,6 +3707,22 @@
       "publishedAt": "2026-12-28T03:16:56.000Z",
       "detectedAt": "2026-12-30T10:38:46.264Z",
       "isGoogleNews": false
+    },
+    {
+      "title": "Thông xe 17 km tuyến chính đường Vành đai 3 TPHCM",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdzBOSmhldEJTaWJBTW9qbFBnSlF6YW9tdjVybkNwbU82WmJpM1N0RHdqZWc4dmUwbDEtWlE5dE00TkFDNGhEUE5XdTQwempZeXRTVnV1LUUwXzVyRzFvck5uT3JtMlFIQUt6SE11b0IwX19iODdwZkhDNDRiamdMZEhYM29uRzlmSF9SQ0R5bktBbTA?oc=5",
+      "source": "BÁO SÀI GÒN GIẢI PHÓNG",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "TP.HCM, Hà Nội",
+      "matchedKeywords": [
+        "thông xe"
+      ],
+      "publishedAt": "2026-12-28T03:04:48.000Z",
+      "detectedAt": "2026-12-31T00:04:24.750Z",
+      "isGoogleNews": true
     },
     {
       "title": "Đề xuất tự thoả thuận khi va chạm giao thông nhẹ",
@@ -5318,6 +5452,24 @@
       "isGoogleNews": true
     },
     {
+      "title": "Hầm Thủ Thiêm tạm ngưng lưu thông 4 đêm để kiểm định sau 15 năm khai thác",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbklHOTdNbkxhdzdDZHFmV3ozUXhvbm40cVNVUElUOUYtbTJJcUhya1FRcTU3NC1FT1gwRGEyZ3RZdU9zM2gySmRVSDhpeHVQYnJPbEdDTGVCbXpyQUxzT3hsSU9yeV80VTRTQmtYWHNVbFoxeHhQYkZ3YkFxNkEwcUNfbFVCTXkwaHp2SXJOclNjbnRBQWZDWXZKa0l2aDdnN0JVakhhS2c4ZlIyUzNhTzRyQjUxSVJP?oc=5",
+      "source": "Thanh Niên",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "tạm ngưng lưu thông",
+        "ngưng lưu thông",
+        "lưu thông"
+      ],
+      "publishedAt": "2026-12-25T10:01:00.000Z",
+      "detectedAt": "2026-12-31T00:04:24.750Z",
+      "isGoogleNews": true
+    },
+    {
       "title": "Hà Nội phân luồng giao thông phục vụ thi công nút giao Olympic trên Quốc lộ 1A",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTkFqZkQxblVNcmVOOWxQLWFjVDRURHlXQ0lIVFlKZ0xJenpyNkFJdGhkLXFVRlpENkcyQkhDV0xJR2xWTnhWUnEzbWlISF8xYmRGSkVHRDVvQUNsYkpWcHpqYTNWeFFiYnBxVkt1dlhCSDhES0lVMXlMcm9WTFVFRHRWSzdFTDZ2U01jSFJDbUpGMGF0Ri1udTZfUkNwWUtNSDBFdGljOUprLVJDUWtPVlN0Qjc?oc=5",
@@ -5386,6 +5538,23 @@
       ],
       "publishedAt": "2026-12-25T09:26:23.000Z",
       "detectedAt": "2026-12-30T11:02:18.514Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Đề xuất trường hợp va chạm, tai nạn giao thông nhẹ không phải báo cơ quan công an",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcGRubFIySWJJbVRsZnVhRDlJa2pkRDJXaXZuTnlCSUhyUXFaaUl0RVlDYkt3NW5hdU04V2tGaDF1d3htZ0tLX3MycDJwWld6MDFSaFZTLXdWci1ZcVJ1am4xS1BlLUpUN25RQ3BHMldrS0FBUXlLYmJLUkxaN2I2UFo0WkxvYjBsUDZFdzgzSFpwN3VTOVd5UXhkMHJibm5yNDZralhVVkV0a092dmpybUVWWmVVRkNsYV9iNkt3?oc=5",
+      "source": "Pháp Luật Plus",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "tai nạn giao thông",
+        "va chạm"
+      ],
+      "publishedAt": "2026-12-25T09:04:00.000Z",
+      "detectedAt": "2026-12-31T00:04:24.750Z",
       "isGoogleNews": true
     },
     {
