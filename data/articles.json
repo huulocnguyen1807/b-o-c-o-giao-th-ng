@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T14:49:27.071Z",
-  "total": 540,
+  "updatedAt": "2026-12-31T21:13:22.863Z",
+  "total": 547,
   "articles": [
     {
       "title": "Nhiều khu 'đất vàng', 'đất kim cương' ở trung tâm Đà Nẵng được chuyển làm công viên",
@@ -16,6 +16,103 @@
       ],
       "publishedAt": "2026-12-31T17:41:00.000Z",
       "detectedAt": "2026-12-31T14:49:19.713Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Gia Lai đặt mục tiêu giảm tai nạn giao thông ít nhất 5% năm 2027",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ3luRnh4MnVvYTNocHBMbkRKVzJpZllJVjJGUHhCbzRBMDB1ZFFfckplbHJNeDU1UURFSTlXakliNUFrUVladENTbnI1dFBhWmdMbThmMm90dmt0TUxlTTY2a3R2Y0xsS0pYUWRGUDEtTU4tcy1nMnJrZ0RsWXdyQk9CeXgyUWdaYi15aVJPWXJWMU1ESUtxbVRrMnV6N01EczI4cktnQQ?oc=5",
+      "source": "Báo Gia Lai",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Gia Lai",
+      "matchedKeywords": [
+        "tai nạn giao thông"
+      ],
+      "publishedAt": "2026-12-31T16:31:12.000Z",
+      "detectedAt": "2026-12-31T21:13:15.730Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Siêu cầu 16.000 tỷ mang tên danh tướng huyền thoại bắc qua dòng sông biểu tượng của Thủ đô: Huy động hơn 800 người thi công xuyên Tết",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQ1hRbUJWT01uWUpKcVp4ZEhudmhjOXJlZ1dpN3d2R25EY21QY0p3Tm13ZXJ5WkY3SG1GV3d2RzdUdmVoNzhGUmhOcjNVcXdlR2QwSzVGVXM0UzQ2UWQwdFpjTm16YzBoTGJzRG9mVk9aZE00Vk8wUjdWNFJCOWpWN1dYU2FzQlpNbjhUOUc4ZFBXRmw0MnMxVFF5NUlVNDJQdWlQcXVFVFJJNnY1bXFCYUZVdDQxV3ZNdmRvajZscllZbWplVDFjelZGUFprMW9sZ0dldU1TSGY4Z1RNV1padERURDNnNVo4b3lXWnlmS01WM3pYVWlhclROaXM?oc=5",
+      "source": "Người Quan Sát",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2026-12-31T16:00:01.000Z",
+      "detectedAt": "2026-12-31T21:13:15.730Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Cao tốc Khánh Hòa – Buôn Ma Thuột thi công xuyên Tết, chạy đua tiến độ",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPckoxamxNOHJ2OWlMWHlsRDJ6OHdkZmNQcm9ZcGJKcnR2UjNNM2I3LUN2UWl0d3BUcmpYMnZBbTVUQ3lWMVNXc1A4eWdldXNNVXRQZkNFUmU4b3g4SHdHaVRCc0h0aHhWaENEVkRqaDR4YWxjR19SR2NTOE1PQUh4QThObmY1LW85bnU5SmprNlR6cWdjc2pSMGVzMy1vLVo1NmgxaWZDamZvdw?oc=5",
+      "source": "VOV.VN",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Đắk Lắk, Khánh Hòa",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2026-12-31T15:24:51.000Z",
+      "detectedAt": "2026-12-31T21:13:15.730Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "&apos;Né&apos; ùn tắc ngày đầu nghỉ Tết Dương lịch, người dân rời Hà Nội về quê trong đêm",
+      "description": "Lo ngại ùn tắc trong ngày đầu nghỉ Tết Dương lịch, nhiều người dân chọn rời Hà Nội ngay trong đêm 31/12, khiến cửa ngõ phía Nam Thủ đô đông nghẹt phương tiện.",
+      "link": "https://vietnamnet.vn/ne-un-tac-ngay-dau-nghi-tet-duong-lich-nguoi-dan-roi-ha-noi-ve-que-trong-dem-2590490.html",
+      "source": "VietNamNet",
+      "categoryId": "ket_xe",
+      "categoryName": "Kẹt xe / Ùn tắc",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "ùn tắc"
+      ],
+      "publishedAt": "2026-12-31T15:12:10.000Z",
+      "detectedAt": "2026-12-31T21:13:15.730Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Hạ tầng kỹ thuật “án ngữ”, cản trở thi công 3 tuyến đường kết nối sân bay Long Thành",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLWJ6UkR3VEpCMEdUNkFJNHlwNEs5Vl9MaTVCWDloN1Bua2J4MU1hbDNFY1dfRTdCREJrY3NQSFR3N21Tcm8yYjBhSlp5aXNNQXRkdFlodG4wd2JubUxCblB3UzJMajdoUHNjLUdFdjBSN0Y0Qko2bXhabUZGeE5icEVIMlVYUWdVaFBFU2RPQ1hNVVpqZ0k0Qm9EbUhmZFQtTHUxUDVFWFNlcHZyZzhkMGhOU0pLc3Rzd29aSlhzbXVid2xnUXpfNQ?oc=5",
+      "source": "Trung tâm Nội dung số và Truyền thông",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Đồng Nai",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2026-12-31T15:11:24.000Z",
+      "detectedAt": "2026-12-31T21:13:15.730Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Gia Lai: Đã mở cửa 3/4 cửa hầm trên dự án cao tốc Quy Nhơn - Pleiku",
+      "description": "Ngày 31/12, Ban QLDA các công trình Giao thông và Dân dụng tỉnh Gia Lai cho biết, các đơn vị thi công dự án cao tốc Quy Nhơn - Pleiku đã mở 3/4 cửa hầm xuyên núi.",
+      "link": "https://baoxaydung.vn/gia-lai-da-mo-cua-3-4-cua-ham-tren-du-an-cao-toc-quy-nhon-pleiku-192261231205439478.htm",
+      "source": "Báo Xây Dựng (Giao thông)",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Bình Định, Gia Lai",
+      "matchedKeywords": [
+        "dự án cao tốc",
+        "thi công"
+      ],
+      "publishedAt": "2026-12-31T15:00:00.000Z",
+      "detectedAt": "2026-12-31T21:13:15.730Z",
       "isGoogleNews": false
     },
     {
@@ -6032,6 +6129,22 @@
       "publishedAt": "2026-12-28T03:16:56.000Z",
       "detectedAt": "2026-12-30T10:38:46.264Z",
       "isGoogleNews": false
+    },
+    {
+      "title": "Hơn 9km đường 10 làn xe ở Đồng Nai thông xe kỹ thuật tuyến chính trước Tết Nguyên đán 2027",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaFVVdDdkOUppMk5XTkZwOHlqd1gtWkNJUWU5ZXY5bmtwMDJ0NUhXQ0dDVFBXa1NLV0ZOaDg5Mk0tVEx3UWdEamFtUHRuNEdycmdXdE1zdC14dUJZcEJnQWFYTW1pWkpHS3R3TGdzY3Q0d1VHV08wdUhpeDVSelQ3d09FNHg1cVI3MUlHSzlRempfS0EwQ1prUEM3NVFib0lyQlZaU3ZrUkwyV2pQcG5MOS1iZmo5NDdpUC1ZX0NDdGkyZzZWVkVz?oc=5",
+      "source": "Laodong.vn",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Đồng Nai",
+      "matchedKeywords": [
+        "thông xe kỹ thuật"
+      ],
+      "publishedAt": "2026-12-28T03:13:42.000Z",
+      "detectedAt": "2026-12-31T21:13:15.730Z",
+      "isGoogleNews": true
     },
     {
       "title": "Thông xe 17 km tuyến chính đường Vành đai 3 TPHCM",
