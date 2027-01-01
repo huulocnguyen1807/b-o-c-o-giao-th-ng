@@ -1,7 +1,74 @@
 {
-  "updatedAt": "2027-01-01T17:39:37.616Z",
-  "total": 654,
+  "updatedAt": "2027-01-01T22:54:13.539Z",
+  "total": 660,
   "articles": [
+    {
+      "title": "TPHCM dự kiến khởi công 12 dự án vốn hơn 38.600 tỷ đồng đầu năm mới 2027",
+      "description": "TPHCM dự kiến khởi công 12 dự án với tổng vốn 38.645 tỷ đồng và khánh thành 8 công trình đầu năm mới 2027, trọng tâm là các trục giao thông cửa ngõ.",
+      "link": "https://vietnamnet.vn/tphcm-khoi-cong-12-du-an-von-hon-38-600-ty-dong-dau-nam-moi-2027-2590566.html",
+      "source": "VietNamNet",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "khởi công"
+      ],
+      "publishedAt": "2027-01-01T22:02:00.000Z",
+      "detectedAt": "2027-01-01T22:54:05.689Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Ngày đầu nghỉ Tết Dương lịch: 38 vụ tai nạn giao thông, 24 người tử vong",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeG84d3pBQUtETS05ZlFjNW00R2EzVTU1STg1NldRUFpnT2x4YmIydjdOVWZvUENnaEs2ZGxfejhfZmFQYVNRODhha2laaHh6TXR6d2o3NE5DcWVIdEdoQTRVZU9mQk9VbjZzbTFnZ2VTMElzTmxkZDVhU1RITHZSZE9qRlJTczhHMmp1ZWxHN0NmeE51aDVoNllORDFTbjNwRWg1UXdESVp5VGdTQ0HSAbMBQVVfeXFMT2RXSllZVG1qQkJ1Y1ZTYzZGSlZfb2JnQXB6OWxMY1V1Q2xVWUx2UHJuQjlTSEFZbzVHV1k0NjRXZURYVUQ4X2w1cEhIenB2NEF3b2l4UkpzOFA5UGJJMkcyby1CTDQzNFBxV1dkd1pIT2NnUzRKTlI4RFQydzZGRVdRaVFtZVlQTU8wNk1TNG1VN3JhbjNxeXBqU2RiSmxoZmlyREFLLTRra3JXQ3BYN2N5X3M?oc=5",
+      "source": "Trí Thức VN",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "tai nạn giao thông",
+        "vụ tai nạn"
+      ],
+      "publishedAt": "2027-01-01T17:00:18.000Z",
+      "detectedAt": "2027-01-01T22:54:05.689Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Tiến độ hai cầu vượt trên vành đai 1 Hà Nội",
+      "description": "Cầu vượt nút giao Giảng Võ - Láng Hạ đã thông xe kỹ thuật ngày 1/1, trong khi cầu vượt Nguyễn Chí Thanh cũng đã thành hình, dự kiến đưa vào khai thác trước Tết Nguyên đán 2027.",
+      "link": "https://vnexpress.net/tien-do-hai-cau-vuot-tren-vanh-dai-1-ha-noi-5162696.html",
+      "source": "VnExpress",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "thông xe kỹ thuật",
+        "thông xe"
+      ],
+      "publishedAt": "2027-01-01T17:00:00.000Z",
+      "detectedAt": "2027-01-01T22:54:05.689Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Tài xế công nghệ tính đường mưu sinh khi phố cổ cấm xe xăng",
+      "description": "Trước lệnh cấm xe máy công nghệ chạy xăng vào vùng phát thải thấp ở Hà Nội, một số tài xế chấp nhận thu hẹp địa bàn hoạt động, số khác tính mua xe điện trả góp để duy trì thu nhập.",
+      "link": "https://vnexpress.net/tai-xe-cong-nghe-tinh-duong-muu-sinh-khi-pho-co-cam-xe-xang-5159285.html",
+      "source": "VnExpress",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "cấm xe",
+        "cấm xe máy"
+      ],
+      "publishedAt": "2027-01-01T17:00:00.000Z",
+      "detectedAt": "2027-01-01T22:54:05.689Z",
+      "isGoogleNews": false
+    },
     {
       "title": "Hà Nội: Thông mặt bằng, nút giao Vành đai 3,5 - đại lộ Thăng Long tăng tốc thi công",
       "description": "Sau khi cơ bản hoàn tất giải phóng mặt bằng, nút giao khác mức Vành đai 3,5 - đại lộ Thăng Long đang có thêm điều kiện tăng tốc thi công. Đến nay, công trình có tổng mức đầu tư 2.384 tỷ đồng đạt khoảng 47% khối lượng.",
@@ -1638,6 +1705,22 @@
       "isGoogleNews": true
     },
     {
+      "title": "Hà Nội mở rộng vùng phát thải thấp, kiểm soát phương tiện lưu thông",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPekNBck1ianQ0NkMtV2ZWcUVBZ1U5dGlXbGE1RXp4TGpnekkzdHpaaTJKMjFlMWZpSnc3T0RaOWMwSUx5b3BLR20xLU5kZ1l5LUVwdDlOalBGU0lhRGJ6TGxzMl9rNTMzWmsyWXRCUmF3bVRQREd0cm5vUG1UOGhRQ19GZmdWV1FTQVdmay1JRVRIZDkzZTFEOHVNclJnRHhiUFllRQ?oc=5",
+      "source": "Tạp Chí Điện Tử Thiên Nhiên Và Môi Trường",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "lưu thông"
+      ],
+      "publishedAt": "2026-12-31T23:18:00.000Z",
+      "detectedAt": "2027-01-01T22:54:05.689Z",
+      "isGoogleNews": true
+    },
+    {
       "title": "Bên trong công trường thi công metro số 2 giữa trung tâm TPHCM đêm giao thừa",
       "description": "Khi TPHCM đón năm mới 2027, khoảng 110 kỹ sư, công nhân vẫn làm việc xuyên đêm, giữ nhịp tiến độ cho dự án metro số 2 (Bến Thành - Tham Lương).",
       "link": "https://vietnamnet.vn/ben-trong-cong-truong-thi-cong-metro-so-2-o-tphcm-dem-giao-thua-2590539.html",
@@ -1719,6 +1802,22 @@
       "publishedAt": "2026-12-31T21:49:00.000Z",
       "detectedAt": "2027-01-01T17:39:30.600Z",
       "isGoogleNews": false
+    },
+    {
+      "title": "Tìm cách giải bài toán ngập lụt ở Quy Nhơn",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iZnI2U3RkMzJLX1NhX19PQjhCel9idEpPNks4RUQ1Vk1neWY1WjNIcUVSN2l3M01lSk9oaXZEY1VTMlEyWFdkUHQzMG5jRmlILURKY1RSVFRpdjRWaHgtX1d5YThjM1BUR0Rfak10TUJ2a28?oc=5",
+      "source": "Vietnam.vn",
+      "categoryId": "ngap_lut",
+      "categoryName": "Lũ lụt / Ngập nước / Sạt lở",
+      "secondaryCategories": [],
+      "location": "Bình Định",
+      "matchedKeywords": [
+        "ngập lụt"
+      ],
+      "publishedAt": "2026-12-31T17:51:14.000Z",
+      "detectedAt": "2027-01-01T22:54:05.689Z",
+      "isGoogleNews": true
     },
     {
       "title": "Nhiều khu 'đất vàng', 'đất kim cương' ở trung tâm Đà Nẵng được chuyển làm công viên",
