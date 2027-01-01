@@ -1,7 +1,199 @@
 {
-  "updatedAt": "2026-12-31T21:13:22.863Z",
-  "total": 547,
+  "updatedAt": "2027-01-01T01:56:22.322Z",
+  "total": 559,
   "articles": [
+    {
+      "title": "Huy động hơn 800 người thi công xuyên Tết tại \"siêu\" cầu vượt sông Hồng 16.200 tỷ đồng do Sun Group đầu tư",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWVNBanVqMVFCMHZGSHRrTnpqcEtEUjlTYWxtS3Y5SDRVTUY2LTdGaVlhYlN2NFBnWE91YXdmOWd6c05yRDg1WUhFcDhHbTJQRW5wN1VQUW5MRzJhSFJHQXh1RDBuajByaXQxTmw4c1NVb3hfTFYxeF9XdHFCbEE2R2Q3RlJwNDRLNUdPZzF2MHBRYk02VmMxWDA0Q1dSU2YxZHoxWktOaVY2ZUU2Y1AyZXc2ZXZMaHNKR1pWU0RCOFJoVXowRGxLUVdWMUZCb3NmSXIzbWhtVHEtalk?oc=5",
+      "source": "CafeF",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2027-01-01T01:35:00.000Z",
+      "detectedAt": "2027-01-01T01:56:14.732Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Kết nối giao thông thúc đẩy tăng trưởng vùng",
+      "description": "TPHCM đang chuyển động mạnh mẽ trong phát triển giao thông. Gần như cùng lúc, nhiều tuyến cao tốc được đầu tư, mở rộng; đường vành đai thông xe, đường sắt đô thị khởi công; các tuyến kết nối liên vùng được thúc đẩy. Tất cả đang hiện thực hóa định hướng phát triển mạng lưới giao thông đa phương thức, liên thông đường bộ, đường sắt, đường thủy, hàng không, qua đó mở rộng không gian tăng trưởng toàn vùng. TPHCM nâng cao hiệu quả quản lý, duy tu hạ tầng giao thông UBND TPHCM trình 2 dự án giao thông ngàn tỷ kết nối với Đồng Nai, Tây Ninh TPHCM đưa tiêu chí sử dụng giao thông công cộng vào đánh giá cán bộ TPHCM đẩy nhanh tiến độ các dự án hạ tầng giao thông TPHCM tập trung nguồn lực gỡ điểm nghẽn giao thông và ngập nước Nhiều cử tri TPHCM quan tâm đến quy hoạch treo, giao thông đô thị, thiếu sách giáo khoa",
+      "link": "https://www.sggp.org.vn/ket-noi-giao-thong-thuc-day-tang-truong-vung-post889525.html",
+      "source": "Sài Gòn Giải Phóng",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [
+        "Lũ lụt / Ngập nước / Sạt lở"
+      ],
+      "location": "TP.HCM, Đồng Nai, Tây Ninh",
+      "matchedKeywords": [
+        "khởi công",
+        "thông xe",
+        "dự án giao thông",
+        "hạ tầng giao thông",
+        "ngập nước",
+        "ngập"
+      ],
+      "publishedAt": "2027-01-01T00:48:14.000Z",
+      "detectedAt": "2027-01-01T01:56:14.732Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Cục Cảnh sát giao thông khuyến cáo 6 hành vi tiềm ẩn nguy cơ tai nạn giao thông",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWkpuUktSNlh4VmJVWFpWcHE4R3FMSF85Wm1WNV80djRZLVBmMVFrRUh4ZURoNmpueGRyT09acldERlhrMjdPS0k5MEExdVpNWkw3bWhzOEIxWC1JeEZ5MFZqM05reXBXNlNqV09HWHhsTmc3ZFRHVl9TYkd5MzJOenRTalpIWHR4djlINkFFX1U4dk9EdUl5WVJnWFgwdlhfaVk5ODl4d09JalVKcWhLSDkzQQ?oc=5",
+      "source": "Báo Thanh Hóa",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [
+        "Sự cố giao thông khác"
+      ],
+      "location": "Thanh Hóa",
+      "matchedKeywords": [
+        "tai nạn giao thông",
+        "tiềm ẩn nguy cơ tai nạn"
+      ],
+      "publishedAt": "2027-01-01T00:29:00.000Z",
+      "detectedAt": "2027-01-01T01:56:14.732Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Dòng người về miền Tây nghỉ tết tăng, CSGT xuyên đêm điều tiết",
+      "description": "Đêm 31.12, dòng xe từ TP.HCM đổ về miền Tây mỗi lúc một đông. Lực lượng CSGT Đồng Tháp huy động nhiều cán bộ, chiến sĩ điều tiết giao thông xuyên đêm.",
+      "link": "https://thanhnien.vn/dong-nguoi-ve-mien-tay-nghi-tet-tang-csgt-xuyen-dem-dieu-tiet-185261231233025988.htm",
+      "source": "Thanh Niên",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "TP.HCM, Đồng Tháp",
+      "matchedKeywords": [
+        "điều tiết giao thông"
+      ],
+      "publishedAt": "2027-01-01T00:25:00.000Z",
+      "detectedAt": "2027-01-01T01:56:14.732Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Phân luồng giao thông phục vụ công tác kiểm định cầu Nguyễn Tri Phương",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZXl5c0F5WWlOVTdUY2FyM2VaRUhfZ2Y5SlJ5TW5kZWRIalVTUHlDMkdWWnJKRy0tbGVjODNYNGFkcmxySWg4bzhYdGZhX1l6ODhlV0ZBS0QwSk43VEIyYTZ4dmREckY3UUlDUmhwNTB3VjZvUWxVUWRDNGp1YlJBM2NQczBLLWU3czlZOGFXT0FTMnRBaW5aby1CVms0QTJEYllPcEtqVnNJeTZmRDV4MzVn?oc=5",
+      "source": "UBND thành phố Đà Nẵng",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Đà Nẵng",
+      "matchedKeywords": [
+        "phân luồng giao thông",
+        "phân luồng"
+      ],
+      "publishedAt": "2027-01-01T00:17:10.000Z",
+      "detectedAt": "2027-01-01T01:56:14.732Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "TPHCM khởi công 13 dự án, khánh thành 7 công trình chào năm mới 2027",
+      "description": "(Dân trí) - Hai tuyến Metro nối khu vực Bình Dương cũ, bãi xe ngầm Công viên Lê Văn Tám, Cung thiếu nhi và loạt dự án giao thông cửa ngõ nằm trong danh mục khởi công ngày 4/1.",
+      "link": "https://dantri.com.vn/thoi-su/tphcm-khoi-cong-13-du-an-khanh-thanh-7-cong-trinh-chao-nam-moi-2027-20261231231924679.htm",
+      "source": "Dân Trí",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "TP.HCM, Bình Dương",
+      "matchedKeywords": [
+        "khởi công",
+        "dự án giao thông"
+      ],
+      "publishedAt": "2026-12-31T23:53:00.000Z",
+      "detectedAt": "2027-01-01T01:56:14.732Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Cao tốc La Sơn - Hòa Liên cấm xe khách từ 9 chỗ, xe tải từ 6 trục từ ngày 1/1/2027",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2tTaDdKcTZhTFoxOXZIQlNQa3BOMjE5YWxlZU51X1B5cXQ3RTBXMkdCaURMTDdhdWJHWkxwQ0I1alBpdWRPQTdtbTBrS3FMWkkwR0FWQnJwWVN2VnhDNzBnSEE2WFdtYnJpVFhiZ2ZnRWljUnFCQkFCTmduZXktQnFROHdNaUtiX3ZrdGZTZFFuTWtPNnY0N2ZwT3FfSkZObmlSRg?oc=5",
+      "source": "Vietnam.vn",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Quảng Trị",
+      "matchedKeywords": [
+        "cấm xe",
+        "cấm xe khách"
+      ],
+      "publishedAt": "2026-12-31T23:49:22.000Z",
+      "detectedAt": "2027-01-01T01:56:14.732Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Bên trong công trường thi công metro số 2 giữa trung tâm TPHCM đêm giao thừa",
+      "description": "Khi TPHCM đón năm mới 2027, khoảng 110 kỹ sư, công nhân vẫn làm việc xuyên đêm, giữ nhịp tiến độ cho dự án metro số 2 (Bến Thành - Tham Lương).",
+      "link": "https://vietnamnet.vn/ben-trong-cong-truong-thi-cong-metro-so-2-o-tphcm-dem-giao-thua-2590539.html",
+      "source": "VietNamNet",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2026-12-31T23:16:43.000Z",
+      "detectedAt": "2027-01-01T01:56:14.732Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "TP HCM dự kiến khởi công đồng loạt 12 dự án đầu năm",
+      "description": "Đường liên cảng Cát Lái - Phú Hữu, mở rộng quốc lộ 22, bãi đỗ xe ngầm 5 tầng, hai tuyến metro kết nối Bình Dương cũ nằm trong 12 dự án TP HCM sẽ khởi công ngày 4/1.",
+      "link": "https://vnexpress.net/tp-hcm-du-kien-khoi-cong-dong-loat-12-du-an-dau-nam-5161896.html",
+      "source": "VnExpress",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "TP.HCM, Bình Dương",
+      "matchedKeywords": [
+        "mở rộng quốc lộ",
+        "khởi công"
+      ],
+      "publishedAt": "2026-12-31T23:00:00.000Z",
+      "detectedAt": "2027-01-01T01:56:14.732Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Hàng loạt chính sách đáng chú ý có hiệu lực từ tháng 1/2027",
+      "description": "(Dân trí) - Nhiều luật mới cùng các quy định về bỏ dán tem kiểm định trên ô tô, cấm phương tiện ở Hà Nội, giám sát trực tuyến thi sát hạch lái xe, tăng lương cơ sở… chính thức có hiệu lực từ tháng 1/2027.",
+      "link": "https://dantri.com.vn/thoi-su/hang-loat-chinh-sach-dang-chu-y-co-hieu-luc-tu-thang-12027-20261231161131994.htm",
+      "source": "Dân Trí",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "cấm phương tiện"
+      ],
+      "publishedAt": "2026-12-31T23:00:00.000Z",
+      "detectedAt": "2027-01-01T01:56:14.732Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Dấu ấn hạ tầng giao thông TPHCM năm 2026: Khởi công, động thổ loạt siêu dự án",
+      "description": "Năm 2026, TPHCM khởi công, động thổ loạt dự án hạ tầng lớn với tổng vốn hơn 670.000 tỷ đồng, đồng thời thông xe nhiều hạng mục trọng điểm.",
+      "link": "https://vietnamnet.vn/loat-du-an-lon-khoi-cong-dong-tho-tai-tphcm-nam-2026-2590153.html",
+      "source": "VietNamNet",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "khởi công",
+        "thông xe",
+        "hạ tầng giao thông"
+      ],
+      "publishedAt": "2026-12-31T22:00:00.000Z",
+      "detectedAt": "2027-01-01T01:56:14.732Z",
+      "isGoogleNews": false
+    },
     {
       "title": "Nhiều khu 'đất vàng', 'đất kim cương' ở trung tâm Đà Nẵng được chuyển làm công viên",
       "description": "Nhiều du khách, người dân khi đến Đà Nẵng đều khen hình ảnh đô thị thoáng đãng, đường phố ít cảnh kẹt xe, quy hoạch tốt. Trong tương lai gần, lõi đô thị miền Trung sẽ có thêm những khoảng xanh mới.",
@@ -2493,6 +2685,22 @@
       "publishedAt": "2026-12-30T17:01:00.000Z",
       "detectedAt": "2026-12-30T13:46:34.304Z",
       "isGoogleNews": false
+    },
+    {
+      "title": "Chủ tịch UBND tỉnh Nghệ An kiểm tra tiến độ Dự án cao tốc Vinh - Thanh Thủy",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTI1dnVlVDMxVDBLMUlJdmNuRFJEeEFvNXhDeHQ4U1k4OG1vVmFpMnQ3R1F5Wmt2RnAtNEN3dDNVaDJBbDZGWlFjT3BkN2gtcUlSSGJVQ1A5RkdOUXFlWU4tVmc0R0FobWZ4X0Q4VkJoMHpMMW5SM25TZDJfUnUxWG1XdXU5cXdpOFBFZ0NJaE5wNUtqZlQybjN2TWRkbVFLbWRmZktMcUpQSFUwYnN2VFJGVWxVTU92LUNhbnh6b3I4OVdRbTBz?oc=5",
+      "source": "Đảng bộ tỉnh Nghệ An",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Nghệ An",
+      "matchedKeywords": [
+        "dự án cao tốc"
+      ],
+      "publishedAt": "2026-12-30T16:00:05.000Z",
+      "detectedAt": "2027-01-01T01:56:14.732Z",
+      "isGoogleNews": true
     },
     {
       "title": "Gia Lai: Tháng 1/2027 sẽ hoàn thiện thủ tục cấp mỏ thi công cao tốc Quy Nhơn - Pleiku",
