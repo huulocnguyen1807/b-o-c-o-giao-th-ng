@@ -1,7 +1,143 @@
 {
-  "updatedAt": "2027-01-01T22:54:13.539Z",
-  "total": 660,
+  "updatedAt": "2027-01-02T03:06:21.820Z",
+  "total": 668,
   "articles": [
+    {
+      "title": "Cầu dân sinh bị võng, dự án sửa chữa khẩn cấp phải hủy vì vắng nhà thầu",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT19CS0pGa2J1UWk3eDhGVTA5TWEwdEt3OHlmNmtNcDU1dDB3U2pDaXNUVjNwdlhNWDRLdkpJWTdoN2prSzlKck1xOExkcXFpSEtjR2lNZTVOUUZ1N19vUktvbkRhNFpDZDNkZXBaMS1qTHMzSXdiQzlhWE95anZwejh2cTF1TzNRNkJ3Y3FiRThLX3JHeHZjN1BXVUwxdHN0Y1Jpc3JLYnIwdHdNdFE?oc=5",
+      "source": "Laodong.vn",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "sửa chữa"
+      ],
+      "publishedAt": "2027-01-02T02:53:53.000Z",
+      "detectedAt": "2027-01-02T03:06:15.541Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Cao tốc La Sơn - Hòa Liên tiếp tục cấm xe khách lớn và xe tải nặng đến hết tháng 6",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeTJBLTBHellmSnk5ZW54dXNJdDNMVElkNGx0OEptaGczd1ZuZDQzdWN3MUFoOFlNX3hrX3p5VzJVZG4wVFA0U1FtZU5hY2JmbXl3WTl2SHdfZmYtVS1VeEEyWGV5djZmbVZaZWVYeFNyak85M3l6eWNmTlRSQzJUTW9aNWhScFJSRXBOTWNWTTVrUW5jYlNoYmxmX0hOTUcxTG5OYWVhLUN1Qkh6ZU4weTVubTZmOUlTLXc?oc=5",
+      "source": "Laodong.vn",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Quảng Trị",
+      "matchedKeywords": [
+        "cấm xe",
+        "cấm xe khách"
+      ],
+      "publishedAt": "2027-01-02T02:23:26.000Z",
+      "detectedAt": "2027-01-02T03:06:15.541Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Đi nhầm vào cao tốc Vân Phong - Nha Trang, người đàn ông bị tông tử vong",
+      "description": "Đi nhầm vào cao tốc Vân Phong - Nha Trang, người đàn ông 58 tuổi quay đầu xe, chạy ngược chiều rồi va chạm với ô tô 7 chỗ, tử vong tại chỗ.",
+      "link": "https://thanhnien.vn/di-nham-vao-cao-toc-van-phong-nha-trang-nguoi-dan-ong-bi-tong-tu-vong-185270101220721123.htm",
+      "source": "Thanh Niên",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Khánh Hòa",
+      "matchedKeywords": [
+        "tông tử vong",
+        "va chạm",
+        "bị tông",
+        "chạy ngược chiều",
+        "tử vong tại chỗ"
+      ],
+      "publishedAt": "2027-01-02T01:10:00.000Z",
+      "detectedAt": "2027-01-02T03:06:15.541Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Từ nay, cấm xe máy công nghệ chạy xăng và xe tải từ 3,5 tấn diesel vào khu vực này của Hà Nội, tài xế cần biết",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMENDeUkzblVyeXlxZkhQRk9VM2VZN2htTjdJUWZ1cFB1em9RU2RvYXdWdlNYN01IWW50RW9CV2Ziei1LNlZQc0hzV0RfY2t6WG45YjBnelpDRkR6UzM5TUZIQWpCQTR3ckNXUXhQU01NTXR5dHpBd3Z3UWpxZ3JmLXhtR2pEa3dYVm1pdXdJemNsdklDR3YzSDViQkNBTVZDanpwWW9pSDBoQ2tiWGdWUEFSTTVlTkFaR3FGMDJYUkRvbU0zUmd2Q2ZZN0o4SFQ2bm9scXBSbGZfUjVH?oc=5",
+      "source": "Người Quan Sát",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "cấm xe",
+        "cấm xe máy"
+      ],
+      "publishedAt": "2027-01-02T00:11:01.000Z",
+      "detectedAt": "2027-01-02T03:06:15.541Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Tai nạn giao thông giảm mạnh trong ngày đầu năm mới",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYS12by03N1VzSHZ6b3EwOGZKeWUzNWZBUFE5YVJuZmhRRGlaZFlzSTE3X0J5b0VKbmQ0WUJCNDRYMXI1TXZxVU1iQm1XY2VUaDVRT3E1SVdkUUtRNGxUdlN2THVwQ3AtNHFLWjdpN2V2THdQTjhPMkN3X2hFOWJYcDF4Y3ljM3ZFbHFsQ09xSkkzNkh2MkZueWI1bWEwQ1RtWHFSWE80SldJbTV6bzhybkF4VjE0eG4wcHc?oc=5",
+      "source": "VOH",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "tai nạn giao thông"
+      ],
+      "publishedAt": "2027-01-02T00:08:44.000Z",
+      "detectedAt": "2027-01-02T03:06:15.541Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Tai nạn giao thông giảm mạnh trong ngày đầu năm 2027",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjNFNHhydkF3WVlsTHFwbVpsamx0TU5VSU05d21OTkNIOTE5NS1KOGg4Q0FVdDV0NjU0b3pzWGQ1dlJtbHYyUnpjblFyN2NnX0V6S1JKU3hPTHFabGhxZVlZZS1PVG9jUmQ0TXV3WlQyY1p4SUluRGtQNGhIdTdrQTFtZU5INmEzNXdxTE52WlJlU19IMkxqaQ?oc=5",
+      "source": "Pháp Luật Plus",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "tai nạn giao thông"
+      ],
+      "publishedAt": "2027-01-02T00:07:00.000Z",
+      "detectedAt": "2027-01-02T03:06:15.541Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Đi xe máy vào cao tốc Vân Phong - Nha Trang, người đàn ông gặp tai nạn tử vong",
+      "description": "Một người đàn ông điều khiển xe máy đi nhầm vào cao tốc Vân Phong - Nha Trang, sau đó quay đầu phương tiện và xảy ra va chạm với ô tô con, tử vong tại chỗ.",
+      "link": "https://baoxaydung.vn/di-xe-may-vao-cao-toc-van-phong-nha-trang-nguoi-dan-ong-gap-tai-nan-tu-vong-192270101203532297.htm",
+      "source": "Báo Xây Dựng (ATGT)",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Khánh Hòa",
+      "matchedKeywords": [
+        "va chạm",
+        "tử vong tại chỗ"
+      ],
+      "publishedAt": "2027-01-01T23:40:00.000Z",
+      "detectedAt": "2027-01-02T03:06:15.541Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Gần 2.000 trường hợp vi phạm nồng độ cồn trong ngày đầu năm 2027",
+      "description": "Ngày đầu tiên năm 2027, lực lượng CSGT lập biên bản xử lý 15.131 trường hợp vi phạm trật tự an toàn giao thông, trong đó có 1.981 trường hợp vi phạm nồng độ cồn, 4.303 trường hợp vi phạm tốc độ... Hà Nội: Cho phép ô tô đi vào làn dừng khẩn cấp Vành đai 3 trên cao đến 21h hôm nay Cục CSGT lập nhóm trên Facebook để tiếp nhận phản ánh của người dân Đề xuất cho chủ phương tiện tự thỏa thuận khi va chạm, tai nạn giao thông nhẹ",
+      "link": "https://tienphong.vn/gan-2000-truong-hop-vi-pham-nong-do-con-trong-ngay-dau-nam-2027-post1908382.tpo",
+      "source": "Tiền Phong",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "tai nạn giao thông",
+        "va chạm"
+      ],
+      "publishedAt": "2027-01-01T23:00:00.000Z",
+      "detectedAt": "2027-01-02T03:06:15.541Z",
+      "isGoogleNews": false
+    },
     {
       "title": "TPHCM dự kiến khởi công 12 dự án vốn hơn 38.600 tỷ đồng đầu năm mới 2027",
       "description": "TPHCM dự kiến khởi công 12 dự án với tổng vốn 38.645 tỷ đồng và khánh thành 8 công trình đầu năm mới 2027, trọng tâm là các trục giao thông cửa ngõ.",
