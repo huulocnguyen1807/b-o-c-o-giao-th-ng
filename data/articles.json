@@ -1,7 +1,490 @@
 {
-  "updatedAt": "2027-01-02T03:06:21.820Z",
-  "total": 668,
+  "updatedAt": "2027-01-02T10:23:25.205Z",
+  "total": 705,
   "articles": [
+    {
+      "title": "Tài xế xe công nghệ lo giảm thu nhập khi cấm xe xăng ở phố cổ Hà Nội",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVzl1WWgwQkpnSnNiMXBsU2NmU0JjUjVsQ2JLakF4M1JSVnpqbGZsZXRRM0p6SFdUY1Y3bEZ0TjNtdy1QOEhZMmppMDZ4bDNWM2c3bGxPQkF0S2EzcGl4eHdWTjhCeldqZC1uOVVldDJEZTZZSHJEOFJoNlhDZHQ5cmd0ZXNvTG5RN0xpUmZJMEd5cGJNZzk1by1zTnpLcUc2dlZTQw?oc=5",
+      "source": "VTC News",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "cấm xe"
+      ],
+      "publishedAt": "2027-01-02T09:57:26.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Hết sạch homestay, tắc đường kéo dài ở Hà Giang",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUlJQbEZGbXFkRzlGQzllTm5SUl9tSHJwWDAyN0ZxaXh1N1pmRzNVR1JkYVhNU1M3TGVmVzdIY1o3YW1SX1E3M0Z6RzdhdjNvWHhsZTJaTjF2dHAxNXpNanllczFlQzFEdk5Pd0NUa0RUUG1DNHF6aDcwNUVXbzhvc1BwdmV4X1RDdFhOajluQVg3cjlCUVRWZw?oc=5",
+      "source": "Znews",
+      "categoryId": "ket_xe",
+      "categoryName": "Kẹt xe / Ùn tắc",
+      "secondaryCategories": [],
+      "location": "Hà Giang",
+      "matchedKeywords": [
+        "tắc đường"
+      ],
+      "publishedAt": "2027-01-02T09:55:52.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Đà Nẵng: Bằng lái hết hạn hơn 3 tháng, tài xế vẫn chở 8 khách lưu thông",
+      "description": "Ngày 2/1, Phòng Cảnh sát giao thông, Công an TP Đà Nẵng đã lập biên bản xử lý tài xế L.N.S (SN 1974, trú TP Huế) về việc sử dụng bằng lái xe hết hạn để chở 8 hành khách.",
+      "link": "https://baoxaydung.vn/da-nang-bang-lai-het-han-hon-3-thang-tai-xe-van-cho-8-khach-luu-thong-192270102163436455.htm",
+      "source": "Báo Xây Dựng (ATGT)",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Đà Nẵng, Huế",
+      "matchedKeywords": [
+        "lưu thông"
+      ],
+      "publishedAt": "2027-01-02T09:55:00.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Thi công xuyên lễ, tăng tốc hoàn thiện cao tốc Mỹ Thuận - Cần Thơ",
+      "description": "Kỳ nghỉ tết Dương lịch không làm gián đoạn nhịp thi công tại cao tốc Mỹ Thuận - Cần Thơ. Các nhà thầu huy động nhân lực, máy móc làm việc liên tục, hướng tới hoàn thành các hạng mục bổ sung theo kế hoạch.",
+      "link": "https://baoxaydung.vn/thi-cong-xuyen-le-tang-toc-hoan-thien-cao-toc-my-thuan-can-tho-192270102153818776.htm",
+      "source": "Báo Xây Dựng (Giao thông)",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Cần Thơ, Vĩnh Long",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2027-01-02T09:49:00.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Toàn cảnh tuyến đường Vành đai 2,5 Hà Nội sau một năm thi công",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV3dNTlVma0c5c1NQYWlObHpIQWIyUm81VS1VTjQxbmgzeEZVYjAwbVhmTXVpQkxFbWM1LWFUY2xPRUx0THZkc2UtS3RoUXcwaWtUaG5XQnlJblFEcmxPVGUyMUJVZUFqWlhTZ2Y0WkFjWGgxbXlpN25TR3B0TWM5Qkw2aWhSWGFUTzZBOFVfOW4xWkFZZ3YzaGVmYVk2czdnVTZV?oc=5",
+      "source": "CafeF",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2027-01-02T08:46:00.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Hàng trăm công nhân thi công xuyên lễ trên cao tốc Vinh - Thanh Thủy",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWXZoRk82a0EwN0R6QWY3LXcza0ppR0dtY2M4Y21lLW55em1sQnVxODdaNEVpdlhZYXNQdE1KVUpUa2xyQWNhc0NCQUdMenI5eGpUUmROaFpKRjdUU2E3c2piWURtQmF2MUhqc0o1bll3V00zNXpybTNkVmVndWF2Z2FsTURYdXYxMl9jSW5LZ0s3amJXSnlfWVpURHIzMDBfOEdBUHhYTTBIUVFWSVE?oc=5",
+      "source": "Laodong.vn",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2027-01-02T08:33:44.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Gia Lai quyết tâm kéo giảm tai nạn giao thông trong năm 2027",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa3laSVc3YUlTd01vekNldms1ZmdfOHBmb3ZoNV9TZng5VzFzNlJtRWRJdEVFbGZ5NHRIRmk1d191azE2WC1xXzk4bUIxa0k3bThvY0xNN3dzeEVGM2Z6b1U5UWpWbHcxUTdQMC0zOFR5QTlLYXZKSVdQX0xibEFNLWJ5WUZoSXdTeGp2ZHdJSkpNamZqRmdGTmhFbEhMTzNwT0tKVzl4VDlJdDkt?oc=5",
+      "source": "chinhsachcuocsong.vnanet.vn",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Gia Lai",
+      "matchedKeywords": [
+        "tai nạn giao thông"
+      ],
+      "publishedAt": "2027-01-02T07:53:00.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Huy động tối đa máy móc, nhân lực thi công cao tốc Quy Nhơn - Pleiku",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTXp2Y3Z2ZXpXSlZ0Z3hGNEVfVkJ5OHdmS2MwWURhMDNVWkU4R1lzYWRHZzdiem9oenh1dHVOdy1kRHlyczd0ZDdOSjdvMVR5WnNhcXNhNU55VmVfTzU2S185eHpEZkR4UWllbFZwRkt5Uklrd3g2YlpIS0FSeVRJN3NmZ2NEUjFrZjRHTlJEWnNlME41OGo2TEZVcVdyRmNkMksxeg?oc=5",
+      "source": "Báo Tiền Phong",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Bình Định, Gia Lai",
+      "matchedKeywords": [
+        "thi công cao tốc",
+        "thi công"
+      ],
+      "publishedAt": "2027-01-02T07:46:00.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Cao tốc Quy Nhơn – Pleiku tăng tốc thi công xuyên Tết Dương lịch",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeUxJTEljc1k5V2lYN2FWYlhCUkZDMjNkZFQ5UW5OWHBNZ2VpXzU3eWJJaF85NlhhUmlEV3hKRlEyYVk3QVdmc0FjR2Z0bVdZWEl5WHFYWjFpTWUxX1FhSXdDOHZJOXBSMjIyem1VMkVabWptdmIyRkJjVXF2U05oNUJXNzE2eE4teWxQWTQ2ZXRJQUZRWHZQeXlaUUJQQ2FQNG00?oc=5",
+      "source": "VOV.VN",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Bình Định, Gia Lai",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2027-01-02T07:34:48.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Tai nạn giao thông trên đường tránh Chư Sê khiến 1 người tử vong",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSVR2S3B2aWZEWWZzZzJZdGJKbWRGMDA4Ym9xZHptMGh3cm02ZnoyNFhCQnd1N2Jmel9CTXI2RDliQm9DYUFaUlBIWWF6N0twb2VHbUgtSTZoOTlENUpERmR1X2ZEQkg0X0ZrTVJoQ1dDYlFYdEVxbEwzUDZyb2NjWHZVQ0ZnQUlOZzNBdng4UzJ0WTU2dmhmRi1BNXJsSF9RZ3RUeDg1RzM?oc=5",
+      "source": "Báo Quảng Ninh",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Quảng Ninh",
+      "matchedKeywords": [
+        "tai nạn giao thông"
+      ],
+      "publishedAt": "2027-01-02T07:28:50.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Khôi phục hạ tầng giao thông, bảo đảm an toàn dịp lễ, Tết",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeTBFSDJQZVV3bTdIenZtM0NuUmpKdTNZNkxCNGF6SjMyTUU5RHhFZFdiZWJLM3hTd1Q4TDhMdjd1YW80bFRPQWUtY0k4YW1hLVNBQUVMSEJsV2pIT3pEZ3dKV1hQZkduRW9ONXFSTjJzcGhDQ3N3bnJIcU9CeEIydzVmVkJTOWdWSGdfVFpUQXB3SDJEM2hoVHVWN28?oc=5",
+      "source": "Báo Gia Lai",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Gia Lai",
+      "matchedKeywords": [
+        "hạ tầng giao thông"
+      ],
+      "publishedAt": "2027-01-02T07:18:03.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Vụ xe máy gặp nạn trên cao tốc: Lỡ đi nhầm tuyệt đối không quay đầu xe",
+      "description": "(Dân trí) - Theo cảnh sát giao thông, xe máy bị cấm lưu thông trên cao tốc. Nếu đi nhầm đường, người điều khiển tuyệt đối không quay đầu, chạy ngược chiều mà cần di chuyển tiếp đến vị trí an toàn, nhờ hỗ trợ.",
+      "link": "https://dantri.com.vn/thoi-su/vu-xe-may-gap-nan-tren-cao-toc-lo-di-nham-tuyet-doi-khong-quay-dau-xe-20270102123141918.htm",
+      "source": "Dân Trí",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "chạy ngược chiều",
+        "cấm lưu thông",
+        "lưu thông"
+      ],
+      "publishedAt": "2027-01-02T06:55:14.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Thăm công trường cầu Long Thành 5.600 tỷ thi công xuyên đêm Tết Dương lịch 2027",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDctLWtpS2dYNm1GemxWRDh6bEZmRlFjcHQ1WkZJc3liekFKSXdRUGpORUx3UHRoZFlxYWNoN2otOXA2NkJGOEx2cEY2SnVCN3hRa3dBOWRJT0xDWGR4LXJHcjlqOVdDZzJJUlBMdVEzbG8yekdKRHZESG55aG5qZlFXQ1dLS0cwOHhZSm1feVhmeDlPVlhVYTZNLW1qeGJpeTRnUFJBekJVb1RoTFlIWGRXWk5xN09x?oc=5",
+      "source": "VietnamFinance",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Đồng Nai",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2027-01-02T06:30:00.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Hà Nội chủ động phân luồng, bảo đảm giao thông thông suốt dịp Tết",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9SVGFUU0pGX2JEZGFmVHkxQUtDZzJlSkpnZGdLTldnTzJuVHc2LUFSMEhqMnhnQnNhQXR0WDBPLUU3UlR1SHNWbXd1ck01V084S1hhWWZYY1VCNzkwamFkejRjcml2b1NGTTV5QVY1NkIzMEhMa01uellObUJISFlteEVicW5CeEZ3T0Jia0pKRnZVQjJFYW9YTWFtaHpqM2F2MDlfd3VnMmgwX3Nv?oc=5",
+      "source": "Báo Kinh Tế Đô Thị",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "phân luồng"
+      ],
+      "publishedAt": "2027-01-02T06:24:00.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Hà Nội: Tối ưu tổ chức giao thông, gỡ \"điểm nghẽn\" ùn tắc",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRERYWWNhd2NJODRJM0o5ajQ1bkI4bHU2YzRLeW1yc0x3YUZwdFh1WnNwSEJpT3NlU2ctUUhXS1pVN0x2UHNjYzBUajdrbll4VEtZdHJjdWRtLVFFQkdZUTdqcUVnSUhvSEVCZFZLdHp5Z01WREwwZnFnYTA3UTBEOE5XOTlnTWlJY053bnRuS1hmb2Vic2lveE9xUkZSbU0?oc=5",
+      "source": "Báo Kinh Tế Đô Thị",
+      "categoryId": "ket_xe",
+      "categoryName": "Kẹt xe / Ùn tắc",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "ùn tắc"
+      ],
+      "publishedAt": "2027-01-02T06:22:00.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Cận cảnh thi công cao tốc Quy Nhơn – Pleiku 43.700 tỉ đồng nối đại ngàn với biển xanh",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUlTeGJQUDNtQ244ZnQtNmE5REVNeDNSV0xEME1sYThaMDFRZF9NUmJhZm56WGd5NGNEcGVLNDQxVWdzckJpemlGNnpuR1hVZmE2U2VSbHhGdVNjbXdGN3NoMXlGWnlCdU1JeEE0ZkF1VGd2M014SFFkamREWG1iVVdXbl9fSTBlS0Z3Y1FuZERxb3lCSWhXVjc2VHFUQlBwV0l5VGJsUUNYUE1QR1pFa0JaTDZJZw?oc=5",
+      "source": "Báo Dân Việt",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Bình Định, Gia Lai",
+      "matchedKeywords": [
+        "thi công cao tốc",
+        "thi công"
+      ],
+      "publishedAt": "2027-01-02T06:10:20.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Cảnh giác nguy cơ tai nạn giao thông từ tình trạng câu cá trên cầu",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY0NTTnJ1NEw2aTZ3SzFlY3J5QW1LTzZ2bC1fZ0wxS0FydW5TNEpwdnhBczgtOEREbXVveGV4dnBvZ2U2RHMyRFJGWFhiYXU0TEdFbmx6Slk3cW1Ndjg2WXFRSnVCSjJkamswWW9PMHpPRzJLRDdNeU1jMXUyWkdnZFNLd1psN3N2RnZzd1AyZmhISjZWU2F2eWFydGxXLWxHemtRUjBBd1lHNHoxS2ZVUnhSdWZPbkpuT3E1ZVJ2emQwbmtG?oc=5",
+      "source": "Công an tỉnh Vĩnh Long",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Vĩnh Long",
+      "matchedKeywords": [
+        "tai nạn giao thông"
+      ],
+      "publishedAt": "2027-01-02T06:03:50.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Cao tốc Cao Lãnh - An Hữu tăng ca xuyên đêm thi công xuyên Tết Dương lịch",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbVBTQVd4SXhVSzUzTU4xX05Wal9wMnRSbHZjVnFxX2dsZEV6Q05sUVROT0Jsd3ViWXBUQ01mQlluVFVqV3ljbGhtcjJzZDU1bjFEMmlyczFTdVJSN0puLTNkTEd3Qk53aTQ3R2NSWjktdE8wdU02dkVOSGtES29GbUVZOW5UcnJyVTA2M3Z3cDJOTTVtbUhrRzBnTGxKOVY2bmpiNGd4SVF0NkU1UkRj?oc=5",
+      "source": "VOV.VN",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Đồng Tháp",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2027-01-02T06:00:44.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "TPHCM đặt mục tiêu giải quyết số điểm ngập nước cao gấp 10 lần năm 2026",
+      "description": "(Dân trí) - TPHCM đặt mục tiêu giải quyết 30 vị trí ngập nước trong năm 2027, tập trung xử lý 6 khu vực ngập nặng. Sở Xây dựng đề xuất chuyển từ phương thức xử lý cục bộ sang giải quyết ngập theo lưu vực.",
+      "link": "https://dantri.com.vn/thoi-su/tphcm-dat-muc-tieu-giai-quyet-so-diem-ngap-nuoc-cao-gap-10-lan-nam-2026-20270102113418011.htm",
+      "source": "Dân Trí",
+      "categoryId": "ngap_lut",
+      "categoryName": "Lũ lụt / Ngập nước / Sạt lở",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "ngập nước",
+        "ngập nặng"
+      ],
+      "publishedAt": "2027-01-02T05:05:02.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Tai nạn giao thông giảm sâu ngày đầu năm, tín hiệu vui nhưng không thể chủ quan",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ1hhLVQ5SUNmd0NiODI3THFfZWVnbjFncjdTN3g0MDZGNjBNRnZXTFZDd2kzS0ppZThHUE9UMjJmb01uVjhUSmVSZURoQ01JYlFSWjVtM2xiYXhRYmJSdUxyV09mVVlxUy1NNVhMOC1ZVlJNYlVzZTNIUnY0QnhNci0yQ1dZQ2NLWGJxTXdJdXpHZURTUHY1R1J6WTU5TndwaURHOFFuWF82dmdNV2lVNFFoVE43VGs?oc=5",
+      "source": "Laodong.vn",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "tai nạn giao thông"
+      ],
+      "publishedAt": "2027-01-02T04:30:54.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Thót tim nữ tài xế lùi ô tô lao xuống sông và màn cứu người giữa giá rét",
+      "description": "(Dân trí) - Bất chấp thời tiết giá rét, anh Nguyễn Lê Hoàn (Cao Bằng) lao xuống dòng nước, kịp thời cứu nữ tài xế dưới sông trong ngày đầu năm mới.",
+      "link": "https://dantri.com.vn/doi-song/thot-tim-nu-tai-xe-lui-o-to-lao-xuong-song-va-man-cuu-nguoi-giua-gia-ret-20270102110749635.htm",
+      "source": "Dân Trí",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Cao Bằng",
+      "matchedKeywords": [
+        "lao xuống sông"
+      ],
+      "publishedAt": "2027-01-02T04:26:55.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "CSGT TP.HCM xử lý xe trộn bê tông dừng, đỗ tùy tiện trên đường",
+      "description": "CSGT TP.HCM tăng cường kiểm tra, xử lý xe trộn bê tông dừng, đỗ sai quy định, gây cản trở lưu thông, tiềm ẩn nguy cơ tai nạn giao thông.",
+      "link": "https://thanhnien.vn/csgt-tphcm-xu-ly-xe-tron-be-tong-dung-do-tuy-tien-tren-duong-185270102105054509.htm",
+      "source": "Thanh Niên",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [
+        "Kẹt xe / Ùn tắc"
+      ],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "tai nạn giao thông",
+        "cản trở lưu thông",
+        "lưu thông",
+        "tiềm ẩn nguy cơ tai nạn"
+      ],
+      "publishedAt": "2027-01-02T04:18:00.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Nhiều dự án giao thông trọng điểm thi công xuyên kỳ nghỉ Tết Dương lịch 2027",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNlFMNXlLNW1MUTg2QWV2d0tTb093MUxuVzlSRTlXMk95aTljWXRaY2g0RnFvV2d0d1hhaHlXV21BM0VMTmpxYlRDSnNRdXdFSGZKR3pSVUk1a1A4QXhBekt2WkpBZ0FTRXNzRkVmVFlXTTUwZTVHYk5vdzd4c1Q4TloxS1VFWFhWeEFnNmVUWUg3S2t1LTNpQnJzdm91RFFBa3R4WlFxRHBQX3c5a0NocXd5Yjg?oc=5",
+      "source": "Đồng Nai Online",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Đồng Nai",
+      "matchedKeywords": [
+        "thi công",
+        "dự án giao thông"
+      ],
+      "publishedAt": "2027-01-02T04:15:00.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Cầu Long Thành mở rộng đạt 91% đốt đúc hẫng, sắp hợp long",
+      "description": "(Dân trí) - Sáng 2/1, 150 công nhân, kỹ sư vẫn thi công xuyên kỳ nghỉ Tết Dương lịch trên công trường mở rộng cầu Long Thành, chuẩn bị hợp long phía bờ TPHCM vào khoảng ngày 10/1.",
+      "link": "https://dantri.com.vn/thoi-su/cau-long-thanh-mo-rong-dat-91-dot-duc-hang-sap-hop-long-20270102101921141.htm",
+      "source": "Dân Trí",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "TP.HCM, Đồng Nai",
+      "matchedKeywords": [
+        "thi công",
+        "hợp long"
+      ],
+      "publishedAt": "2027-01-02T03:56:07.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Ngày đầu năm 2027, số vụ tai nạn giao thông giảm gần 46%",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTVV6NG1xT1pWLW5weFYtMTNnbHh4aFN2bWJvdXBJclNBWFJwTXpRQ19OMEltZFZZdW5xUHNVNHlQcGZyaFlva3c5UXppY25LM0w4T3h1Mk5XSy1YVVBDamlaTy1CMGp3dm1QRUZPeG1XRjN2M1kzb3JtNXZPTThhcDN6VE9vRUZvSVByRg?oc=5",
+      "source": "Báo Công Lý",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "tai nạn giao thông",
+        "vụ tai nạn"
+      ],
+      "publishedAt": "2027-01-02T03:51:01.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Ô tô con va chạm với xe khách: 12 người tử vong, hiện trường ai nhìn cũng xót xa",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbDRpazBlcVpQLVlqbmd3OWZsTE4zTkpkd09oMFZJR0pScnJHakp5dWNxTzBNaXEzTlhvMXl2WEZiaFdoT3RiWGJiVHp4Qm5LeHNfMThTYTRxZWl6a1RiOU1mRmFQeWNaSXhrN3hBdk1rMHdOd1p1d2JRSlBvT0MzMldQQ3Y0REpvbGs5eE81MkMxUXZLUk1YZVQ3NjNTOFNIdldoNmh5M2UySEI0MFZ0N044Um5rNlNUcEU1aWkxandOOG5K?oc=5",
+      "source": "Góc nhìn pháp lý",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "va chạm"
+      ],
+      "publishedAt": "2027-01-02T03:40:40.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Hà Nội thông xe cầu vượt Giảng Võ – Láng Hạ, kỳ vọng giảm ùn tắc giao thông",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTXJoTVZYSlhnRlpKcU1ET0g0ajZ6cUlsa1Jzcnp0RXlmSExPQTJFbk0yeFozMG5HUEtuR3dYaXhDV3A0U1VnS3JQcW9qc25tZWpnRkQyVzdRTkpXOEI3SUlncnlPT05Zc3RpVlpsay01elJFbGhIT0thWWYzSnV6RGNvQWZsb0d0b2FpMzZVSlBzYThUSVpvSHltUjdVSU1zN0dBeThCajdhTXFQdHJCcG5ZaVlQN2JqUXc?oc=5",
+      "source": "thethaovanhoa.vn",
+      "categoryId": "ket_xe",
+      "categoryName": "Kẹt xe / Ùn tắc",
+      "secondaryCategories": [
+        "Thi công / Hạ tầng"
+      ],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "ùn tắc giao thông",
+        "ùn tắc",
+        "thông xe"
+      ],
+      "publishedAt": "2027-01-02T03:33:00.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Những ngày đầu năm 2027: Tai nạn giao thông giảm gần 46%, hơn 22.000 trường hợp vi phạm bị xử lý",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbEw5YmRsRVh6Z0xwXzkxZGpRRktvZVRDOWIteTdYSG5OdS1MOGRBdVZ2cXlOTENINUhoRklWVWwyTFRWU3RxazhubThYU0RoMDRhdHBFQ3BDVFZlZEZrY3BIQm5mZGF5NjVfYmo2bGFIRTZ6dDhrMG1WMjh5Y1lWT1JTTmhYeE0tRHhFbmp6VmpHeDc0V2pPX3VLNWlBU3BneW9oeGU0U1FsMFZKeUFqalpTTkdSLTJpSkZWMXowOEZrUjVIbW9BSm5iX3hua2M?oc=5",
+      "source": "CafeBiz",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "tai nạn giao thông"
+      ],
+      "publishedAt": "2027-01-02T03:13:00.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Đồng Nai phấn đấu khởi công 8 dự án giao thông trọng điểm năm 2027",
+      "description": "(Dân trí) - Ngoài việc đẩy nhanh tiến độ các công trình trọng điểm, tăng cường liên kết vùng, trong năm nay, ngành xây dựng TP Đồng Nai phấn đấu khởi công 8 dự án hạ tầng giao thông.",
+      "link": "https://dantri.com.vn/thoi-su/dong-nai-phan-dau-khoi-cong-8-du-an-giao-thong-trong-diem-nam-2027-20270102100503823.htm",
+      "source": "Dân Trí",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Đồng Nai",
+      "matchedKeywords": [
+        "khởi công",
+        "dự án giao thông",
+        "hạ tầng giao thông"
+      ],
+      "publishedAt": "2027-01-02T03:12:46.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": false
+    },
     {
       "title": "Cầu dân sinh bị võng, dự án sửa chữa khẩn cấp phải hủy vì vắng nhà thầu",
       "description": "",
@@ -33,6 +516,56 @@
       ],
       "publishedAt": "2027-01-02T02:23:26.000Z",
       "detectedAt": "2027-01-02T03:06:15.541Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Hà Nội: Siết chặt quản lý thi công, bảo đảm môi trường và giao thông",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdjZZM1NXQklaNzlrRFRDenpPd0h4TTVOX0otSHIzckdFNjBRSTByLTRJU3JhNGoxTlMzZ0oxRFJNTWRvYzN3LW9QdzJzd01tcjE0cm1VT1VvM3VCRTFGUDkxWlc0bEJpTU9SNzFRWkhSa0ZUaTRVNUNya2t6ajhzNnJXWDFmc2RMOHZBUHpFdzVPS09vNlM1XzZfajd0MXFpVDU0Yi01QVZyVUJEQ1E?oc=5",
+      "source": "https://suckhoemoitruong.com.vn/",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2027-01-02T02:10:26.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Ngày đầu năm 2027: Gần 2.000 trường hợp vi phạm nồng độ cồn, 38 vụ tai nạn giao thông",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRWJESXlBaWxuaU9sSTJNQUN4WHNwVV9OMFpLUDRhTDdXOGt4cndUdERFSDJFa1J4Z0o5SEFpem5mbS1oMklCNUJ3d3JTSjkxaEs3eHF3VkZpNnJseWhsVGxaS1hxVTFKRU1ldG9idmU4emdhbzZUbmVsQzc4bHZOTXFDRW9NVkhvYUR2OFFvc0ltMGk2NFhmX1VMMjgweEZuSWFEMFpvSTUxSzRtRE4wa3czc2JvMGE5ako0cnFMS3B1dHE2eURZQm9QYXjSAcoBQVVfeXFMUFBpaTBnTEUxOWpHXzVWN1l1cXBxSDVxa1NfelJ6aHJiQlBiVml1bmgwNjlrajJ1MG5Rd1I2NkhjcmxrZE9ORzE5NzhrY2FVejZkcjhmc0Y1Yno0cWNWVUtvcnhSUTNFOWwwUEhDcEZlTHk2SEJ3ZFBNSUdPM183MUVxNDF6bDJWM29XSFVRbGdCYy1YWmxOa3ZWMG92V1FtTDd4ZkpoaF93dkFmMDdwVXZCS1dEQXVSRHAyb042TEJkUmNQbmxnTVE3Zw?oc=5",
+      "source": "Người Đưa Tin",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "tai nạn giao thông",
+        "vụ tai nạn"
+      ],
+      "publishedAt": "2027-01-02T02:07:00.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Cả nước xảy ra 49 vụ tai nạn giao thông ngày đầu nghỉ Tết Dương lịch",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFB6Mi1YZXJXc3RQT0JOVnRDakE5N29BUzNJNmUtUkNQak9NZHZVUkpfSUFTaTl2UTNpM3RhMFQ1UlRESUxxbW1hYUh6SDFSTWNhUWVUTXdHTk9ub0ZNWDVidUE1bEhBZS1YaVhVc2VxY2R2TTlfYzhMYWYtenlYcTJoUmMwT3c3X3FRMkczNTB5a1dmWVhlZmZrcw?oc=5",
+      "source": "Báo Đại Đoàn Kết",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "tai nạn giao thông",
+        "vụ tai nạn"
+      ],
+      "publishedAt": "2027-01-02T01:52:16.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
       "isGoogleNews": true
     },
     {
@@ -390,6 +923,23 @@
       "isGoogleNews": false
     },
     {
+      "title": "Toàn quốc ghi nhận 38 vụ tai nạn giao thông trong ngày đầu năm 2027",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSXFTYm5HRjZGSnFmUG9CSEFfdmVvMXN1RWtuNVBMZU4wWEtHLXdURXp2dXBhVm1uTUIyVWZxV1Y2M3R0NDJMZDdJbHpPN3lMSEVTVDVaak5TWVZKUnowSm5lNWY3X1J3X3NDcjJJdmtjWHhfeXRCeW5UbElyc2JNZy1ZUTRCVlVkVjhOY3NZd2RnUEQwNG5HOXY3c0dRSVZwRlprNEVxdTJBM043Q0VyZGk3d0puSEU?oc=5",
+      "source": "Báo Sức khỏe & Đời sống",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "tai nạn giao thông",
+        "vụ tai nạn"
+      ],
+      "publishedAt": "2027-01-01T12:37:00.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
       "title": "Ngày đầu năm 2027, tai nạn giao thông giảm cả 3 tiêu chí",
       "description": "Ngày 1-1, Cục Cảnh sát giao thông (CSGT, Bộ Công an) cho biết, trong ngày đầu tiên của kỳ nghỉ Tết Dương lịch năm 2027, tình hình tai nạn giao thông trên cả nước giảm cả 3 tiêu chí về số vụ, số người chết và số người bị thương so với cùng kỳ năm 2026. Khẩn trương điều tra nguyên nhân tai nạn giao thông đặc biệt nghiêm trọng tại Đắk Lắk Vụ nữ sinh tử vong do tai nạn giao thông ở Vĩnh Long: Hoãn xét xử phúc thẩm Hỗ trợ tài xế thu gom 10 tấn hàng hóa sau tai nạn lật xe",
       "link": "https://www.sggp.org.vn/ngay-dau-nam-2027-tai-nan-giao-thong-giam-ca-3-tieu-chi-post889615.html",
@@ -729,6 +1279,22 @@
       ],
       "publishedAt": "2027-01-01T09:49:31.000Z",
       "detectedAt": "2027-01-01T17:39:30.600Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Cấm xe vùng phát thải thấp mới, Hà Nội sẽ bố trí dừng đỗ thế nào?",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWV9yLUQwN015MlpBT3gwVHFuOUlRbE16ellxSG1tLXVFT1hibHBCTDJDVmhuRm95Q1VrVWdVc05SNVpKNkcyNXlkbC0xTmVBRU5aZE1UaVV3bUlxZ0ZIVV9TQTZBYzg5WDlDbGg0ck5FQ1B1Xzh6WWdfS2lBMjQ5ZUM3VGxoYXdIVkV5U2VreEZhbXY1am5MZWlMOVlidmRkbDFyWVZfUnpvSzVCZWxzWHNqZzY?oc=5",
+      "source": "Công dân & Khuyến học",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "cấm xe"
+      ],
+      "publishedAt": "2027-01-01T09:47:00.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
       "isGoogleNews": true
     },
     {
@@ -1970,6 +2536,22 @@
       "publishedAt": "2026-12-31T17:41:00.000Z",
       "detectedAt": "2026-12-31T14:49:19.713Z",
       "isGoogleNews": false
+    },
+    {
+      "title": "Bộ Xây dựng huy động toàn bộ hạ tầng giao thông phục vụ phòng thủ dân sự",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeEtaaDAydVZhMGR5VHN5LW9vU2xzZFVoLW5Yd2l0bUlkY2hxN1g4Yk1qX0dkOUVaWW9sT1ZFZU1SZ2NQMGZoTjBOVV95ZmlrR1N6QzYyWDhnR2ZMQTFaSEp0bFlBX05ydF9wUlZXY2cxbEIyclN4alkzNUJjRHFPblBFaTkxemVmLVZ5NVJNczVkNTdqdzlfUm01bzl3MkFwc1dvenZ3WTdoR21jdUE4d2ZEaUxqTkptSnNVZ2lENk85c3k1N0E?oc=5",
+      "source": "dangcongsan.vn",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "hạ tầng giao thông"
+      ],
+      "publishedAt": "2026-12-31T16:53:00.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
     },
     {
       "title": "Gia Lai đặt mục tiêu giảm tai nạn giao thông ít nhất 5% năm 2027",
@@ -3320,6 +3902,23 @@
       "publishedAt": "2026-12-31T07:24:00.000Z",
       "detectedAt": "2026-12-31T14:49:19.713Z",
       "isGoogleNews": false
+    },
+    {
+      "title": "Hà Nội: Thi công cầu Trần Hưng Đạo xuyên Tết Dương lịch",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTVNLVEJ0NDd4bWdDVjBuVzEydkRlbzBBSnRzek1FUmdPWXFkaWFJc2VvUmhGNDB4Wl9KN1k0bG8yaE1aaU0yWXdaaDlvci00cVUtUmI3M3JYeVZsMzRLWFN3b1kwaEl1ZGpmZGdlcjZGZWxudEZfVVdNdGI3bUJJWmxBdE03OVAwbWpEUkZ5ek5IQXhacjYwal9QZUlPMGVEcl9Vem1wVQ?oc=5",
+      "source": "Người Đưa Tin",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "thi công cầu",
+        "thi công"
+      ],
+      "publishedAt": "2026-12-31T07:22:00.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
     },
     {
       "title": "Tổ chức phân luồng giao thông phục vụ chương trình nghệ thuật Thái Nguyên chào năm mới 2027",
@@ -5965,6 +6564,22 @@
       ],
       "publishedAt": "2026-12-29T23:45:00.000Z",
       "detectedAt": "2026-12-30T10:38:46.264Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Cải tạo, tổ chức lại giao thông tại 2 nút giao và 4 tuyến đường",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcUZxRlZPZ3g2RXRSY2VNcVYwR2d4S3RrWTdHMnI3cjhMVmRqSU5IZlYzNzYtSFYtbjNNeVBIN21GVFNLSlpIbHlEMkRlQzJ6OEt6UzRWaGNLNjNLcUoxeTk0V0NUVVhucDdTQThMRXRDSW9QR1J6R1ZOWUlNNFJkZ2Q1eng2SWNzR1RaZEd6Y3Fpa0NXdkxfT0xucTZNZw?oc=5",
+      "source": "Báo Hải Phòng",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Hải Phòng",
+      "matchedKeywords": [
+        "tổ chức lại giao thông"
+      ],
+      "publishedAt": "2026-12-29T23:30:01.000Z",
+      "detectedAt": "2027-01-02T10:23:11.317Z",
       "isGoogleNews": true
     },
     {
