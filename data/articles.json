@@ -1,7 +1,504 @@
 {
-  "updatedAt": "2027-01-02T10:23:25.205Z",
-  "total": 705,
+  "updatedAt": "2027-01-02T16:59:59.030Z",
+  "total": 739,
   "articles": [
+    {
+      "title": "Vụ đi nhầm vào cao tốc, tài xế tử vong sau va chạm với ô tô: Người lái xe máy cố tình vượt chốt trực?",
+      "description": "Liên quan vụ xe máy đi nhầm vào cao tốc, sau đó quay đầu và xảy ra va chạm với xe hơi, đơn vị quản lý cao tốc cho biết người lái xe máy đã cố tình vượt chốt trực tại lối vào.",
+      "link": "https://tuoitre.vn/vu-di-nham-vao-cao-toc-tai-xe-tu-vong-sau-va-cham-voi-o-to-nguoi-lai-xe-may-co-tinh-vuot-chot-truc-100270102165835008.htm",
+      "source": "Tuổi Trẻ",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "va chạm"
+      ],
+      "publishedAt": "2027-01-31T22:26:00.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Toàn quốc ghi nhận 51 vụ tai nạn giao thông trong ngày 2/1",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3FjbnNrWWpoTG5nLWJQMWx4cG1sQndxeGpHa25Ocm44SDFIa3h4VzhWMjI4cDdiVVdtZ3BUN0RVVTA2VjZEeUh6M3dHNWRtM1JCanZlSUsxSVlCWHJ3QzFYQ3Q5S1h1MEl4Mk9tVmlTeGtQd0xDWmtFTW1CbFQzTnlON0xraUg3S1gyZjM5NW5MQm44RmZ2OTVLa1VBUXNvb0t4bDQxS25RS1dWVFYtTlpISGYwVUxV?oc=5",
+      "source": "Tin tức 24h",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "tai nạn giao thông",
+        "vụ tai nạn"
+      ],
+      "publishedAt": "2027-01-02T16:37:00.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Tai nạn giao thông giảm sâu trong ngày nghỉ thứ hai dịp Tết Dương lịch 2027",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2trUENWbEdZeElUUTdudWRIRWRPMlItQWNicFZZdktoSVhVZGFybGpSWll5T0c1TzBxOGRqTEZnNmF5TmowWkNNRUtMWjhjb0QwRHFRbGhJb2xwV3VabGd2RjVUV1Q2eTNHMldqM3YxNS1PbDllbGxJVGNXa0o3V0RtZlRfc2RwUElNVWo2d0dNMWZ4Q1N1bEU5UUk5aXBvWnlOVnR4SFdsNXV5ZTc5Vw?oc=5",
+      "source": "Báo Nhân Dân điện tử",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "tai nạn giao thông"
+      ],
+      "publishedAt": "2027-01-02T13:53:33.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Thành phố Hồ Chí Minh: Va chạm với xe container, hai người thương vong",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSnRZelpkeEZSX0MtdTUwckhtVUZIeVhQTEFYeDRmYU02aUo3VEdLWkFqTzRBYU5Ldm5rMUprakotbDZRX280TXd6eWxoVVE1UkN5Z0c1MnBLNHhZWG5wczQ5NlVBZFlpNy03RC13Vm1wSXY0WS1KckViaWxtR1hILXp2QXJ4TDBoY0Zfd2dnZHN0STZPc013a2hQMnBpTnhhUzVlNmtkLWsxQVBaNXFld29NdDBCSW8?oc=5",
+      "source": "chinhsachcuocsong.vnanet.vn",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "va chạm"
+      ],
+      "publishedAt": "2027-01-02T13:40:00.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Bổ sung biển báo, vạch kẻ, sơn gờ giảm tốc 75 tuyến đường ở Nghệ An",
+      "description": "Ban Quản lý bảo trì đường bộ Nghệ An (Sở Xây dựng Nghệ An) chỉ đạo các nhà thầu đẩy nhanh tiến độ, thi công ban đêm, xuyên tết Dương lịch, quyết tâm vượt tiến độ dự án cải tạo, nâng cấp hệ thống an toàn giao thông các tuyến đường thuộc TP Vinh cũ.",
+      "link": "https://baoxaydung.vn/bo-sung-bien-bao-vach-ke-son-go-giam-toc-75-tuyen-duong-o-nghe-an-192270102145647649.htm",
+      "source": "Báo Xây Dựng (ATGT)",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Nghệ An",
+      "matchedKeywords": [
+        "thi công",
+        "nâng cấp",
+        "bảo trì"
+      ],
+      "publishedAt": "2027-01-02T13:34:00.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Xe bồn chở xăng dầu lao thẳng vào tiệm tạp hóa",
+      "description": "Xe bồn chở xăng dầu bất ngờ lao vào tiệm tạp hóa và nhà cộng đồng buôn Kđoh (xã Cư Pơng, Đắk Lắk), khiến nhiều tài sản hư hỏng. Hai phụ nữ đi xe máy va chạm với container, 1 người tử vong tại chỗ Lễ mừng lúa mới của đồng bào Xơ Đăng Đổ xô đi Mộc Châu ngắm hoa bất chấp trời rét 7 độ C",
+      "link": "https://tienphong.vn/xe-bon-cho-xang-dau-lao-thang-vao-tiem-tap-hoa-post1908549.tpo",
+      "source": "Tiền Phong",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Đắk Lắk, Sơn La",
+      "matchedKeywords": [
+        "va chạm",
+        "tử vong tại chỗ"
+      ],
+      "publishedAt": "2027-01-02T13:22:58.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Tai nạn giao thông giảm cả 3 tiêu chí, giao thông cơ bản thông suốt",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUE0tUFZ6bjBoNF9uNXhfS1B1S0dVOWxjUFQ1UExXdUw2TE80UVFEVl9hdDVQcTZIdHNLS09nT2xWLUxxVG12Y0lVY2xYNGJ2VzliMGhGR2tfVEYtbElVR01lR2ZhbnlzcC1VS3JZdnFTWkIySkZmU1dmbXhEbXN5WHBUOWpvVG1qcE1SUDR6SS1qc2NhdUNrSVdsVDdVRy1WTmtZ?oc=5",
+      "source": "Báo Hải Phòng",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Hải Phòng",
+      "matchedKeywords": [
+        "tai nạn giao thông"
+      ],
+      "publishedAt": "2027-01-02T13:07:01.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Tai nạn tại nút giao Tân Vạn ở TPHCM, 2 phụ nữ thương vong, giao thông ùn tắc kéo dài",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSlh2aFpoN3Y4U3hPSDVBZ0F0a0VaMjhaYzdsb0FDSEdBUENEcWNIVUlVRkN1eDV0aHdZX1NvbDJaRnZENm12bzJZcW9aY3FDUVlhMDU5cmlKWDJNUmpKdVhjMWc1M1BOWDA0X0hoZm5rMlBHYkc0dXFhbTdRSnp3TWZjdzNfUmhIbHQyMGg1Umg1Q3E4NnBIVlZnWmx4UktTeUQ1SExoQXBfazRaNXo5NmM1VWRDdkFneTBtWF9B?oc=5",
+      "source": "Laodong.vn",
+      "categoryId": "ket_xe",
+      "categoryName": "Kẹt xe / Ùn tắc",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "ùn tắc kéo dài",
+        "giao thông ùn tắc",
+        "ùn tắc"
+      ],
+      "publishedAt": "2027-01-02T12:56:44.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Tai nạn giao thông khiến 2 người đi xe máy trên quốc lộ 1 tử vong",
+      "description": "Tai nạn giao thông khiến 2 người đi xe máy tử vong. Vụ tai nạn vừa xảy ra chiều 2.1 trên quốc lộ 1, thuộc địa bàn xã Phan Rí Cửa, tỉnh Lâm Đồng.",
+      "link": "https://thanhnien.vn/tai-nan-giao-thong-khien-2-nguoi-di-xe-may-tren-quoc-lo-1-tu-vong-185270102191902798.htm",
+      "source": "Thanh Niên",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Lâm Đồng",
+      "matchedKeywords": [
+        "tai nạn giao thông",
+        "vụ tai nạn"
+      ],
+      "publishedAt": "2027-01-02T12:45:00.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Hiện trường vụ tai nạn giao thông thương tâm ở Lâm Đồng, 2 người thiệt mạng",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQczYyTzk4SmVBSlNDR216UFVfSXBobnFiMTZrcTYzMEFVRmc2VkZUM2hwQmduUkczOEU3X1lHd05LQnQ4aE9uVTBMOW1aNUU5RFZaN2xnNlNTNXA0UFRoazJDdXBLcVRVeDhRSHNoZGNJSm9iRDhLa3RRZGFWcFBjRG1rek1IdHgzRXNZejFNSzM0ZTVoUmpaVXJFLVI5NXlmS2l2dXIzc3BmeFpKQ2Rla3B0a2ZQUlllSmfSAb8BQVVfeXFMTUV2eG5oVjlUUGpnRFdnTzRiWWRleERnZXNFOWc0d0VSZ2tSa2xTYVBEZWQ3RHRpSGFGQ3A3QjZ1Zm5Geng1N1pDQnpzc2doSzc2MUR1dDlJZk5TV3ZVQjRLWFZsWjljZjhhb3VmQng1OHBfeFJSR0Nwcmt6emZaRjIyeXRKSmFwdWhSUzlDRFIzVXR1bDlSekctSFNrLXlkclpCa1BQYnlDME9aYVBKVXhoTzZvZUhySGUwdUx0T00?oc=5",
+      "source": "Báo Đời sống và Pháp luật",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Lâm Đồng",
+      "matchedKeywords": [
+        "tai nạn giao thông",
+        "vụ tai nạn"
+      ],
+      "publishedAt": "2027-01-02T12:35:00.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Ngày 2-1, toàn quốc xảy ra 51 vụ tai nạn giao thông, làm 26 người chết",
+      "description": "Ngày 2-1, Cục Cảnh sát giao thông (CSGT) Bộ Công an cho biết, trong ngày, tai nạn giao thông giảm cả 3 tiêu chí so với cùng kỳ năm 2026. Ngày đầu năm 2027, tai nạn giao thông giảm cả 3 tiêu chí Trắng đêm phân luồng điều tiết giao thông Thủ tướng Lê Minh Hưng yêu cầu không để thiếu hàng, ùn tắc giao thông trong dịp tết",
+      "link": "https://www.sggp.org.vn/ngay-2-1-toan-quoc-xay-ra-51-vu-tai-nan-giao-thong-lam-26-nguoi-chet-post889697.html",
+      "source": "Sài Gòn Giải Phóng",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [
+        "Kẹt xe / Ùn tắc",
+        "Cấm đường / Phân luồng"
+      ],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "tai nạn giao thông",
+        "vụ tai nạn",
+        "ùn tắc giao thông",
+        "ùn tắc",
+        "điều tiết giao thông",
+        "phân luồng"
+      ],
+      "publishedAt": "2027-01-02T12:30:59.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Khánh Hòa tạm dừng lưu thông qua cầu gỗ hơn 20 năm tuổi, sắp xây cầu mới hơn 809 tỷ mang hình dáng nụ trầm",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWndwM3daekszcWhBaTNXNDlJWVhDSDNRbWd3eENFOFRmbnZkVXRnMmZuTzNRNHNmaDFvYVFJaDI1aFVWb25meV9HalQ4UC11aFV5NXMwb0JrWVRrNUJ3TU1qV3k0OUQxTmJEMEtYU095SHBqQk5yVVpwd1oyU3JrQ1hqci1xZUFxVjRLbzdIbXY1cE4yNzJkMzQ3LUNrSEpUVTM4dnJjUDFVSVpobVRqN25LNk0yRWxwem5hU3BJZHBxM1VjTnFMUWcxMERCN2w4SjZOVnNOMDM?oc=5",
+      "source": "Người Quan Sát",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Khánh Hòa",
+      "matchedKeywords": [
+        "tạm dừng lưu thông",
+        "lưu thông"
+      ],
+      "publishedAt": "2027-01-02T12:00:01.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Xe máy tông đuôi xe tải trên quốc lộ 1 ở Lâm Đồng, 2 người tử vong",
+      "description": "(Dân trí) - Khi xuống dốc Hồi Long trên quốc lộ 1 đoạn qua xã Phan Rí Cửa (tỉnh Lâm Đồng), xe máy chở hai người bất ngờ tông vào đuôi xe tải chạy cùng chiều phía trước, khiến cả hai tử vong tại chỗ.",
+      "link": "https://dantri.com.vn/thoi-su/xe-may-tong-duoi-xe-tai-tren-quoc-lo-1-o-lam-dong-2-nguoi-tu-vong-20270102183417742.htm",
+      "source": "Dân Trí",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Lâm Đồng",
+      "matchedKeywords": [
+        "tông đuôi",
+        "tử vong tại chỗ"
+      ],
+      "publishedAt": "2027-01-02T11:58:39.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Cả nước có 26 người chết vì tai nạn giao thông trong ngày 2/1",
+      "description": "(Dân trí) - Trong ngày thứ hai của kỳ nghỉ Tết Dương lịch, toàn quốc xảy ra 51 vụ tai nạn giao thông làm chết 26 người, bị thương 30 người.",
+      "link": "https://dantri.com.vn/thoi-su/ca-nuoc-co-26-nguoi-chet-vi-tai-nan-giao-thong-trong-ngay-21-20270102183835531.htm",
+      "source": "Dân Trí",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "tai nạn giao thông",
+        "vụ tai nạn"
+      ],
+      "publishedAt": "2027-01-02T11:56:58.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Ngày thứ hai của kỳ nghỉ Tết Dương lịch 2027: Tai nạn giao thông giảm cả 3 tiêu chí so với cùng kỳ",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYXpHalExQVNPVUl6aW5Ic2tfUU9fMHpROVNmU3d3WUFDb0JpLVVESEZ0dThNckdTbDFZVFBoSlJfNHg0UldpbjZnNmVxdUozZzVWSzRVR1BIeFBmTWtKYk9KMmVTdWlsWjZFSENDYktpN2xpdkNCeTRtZ3MtNXJsUDFtQVRXY0lQbGMtRkRyRzJacHpXUnZDSXdYclNWMlFFa21XSWRIU2FlSHUxUzJnY3JKdG0yQ0JOb3k1a19tU1hRYm1YdTJ2THZUSzBQN3pZclAw?oc=5",
+      "source": "Báo Đại biểu Nhân dân",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "tai nạn giao thông"
+      ],
+      "publishedAt": "2027-01-02T11:55:01.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Hai phụ nữ đi xe máy va chạm với container, 1 người tử vong tại chỗ",
+      "description": "Vụ va chạm giữa xe đầu kéo container và xe máy trên quốc lộ 1, đoạn qua nút giao Tân Vạn (TPHCM), khiến một phụ nữ tử vong tại chỗ, người còn lại bị thương. Clip: Xe máy phanh gấp, trượt ngã vào đầu ôtô Chạy đua từng giây cứu nạn nhân vụ sập cần cẩu ở TPHCM Nữ sinh tử vong dưới bánh xe khách ở TPHCM",
+      "link": "https://tienphong.vn/hai-phu-nu-di-xe-may-va-cham-voi-container-1-nguoi-tu-vong-tai-cho-post1908541.tpo",
+      "source": "Tiền Phong",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "va chạm",
+        "tử vong tại chỗ"
+      ],
+      "publishedAt": "2027-01-02T11:35:51.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "TP.HCM: Người phụ nữ đi xe máy tử vong sau va chạm với xe container",
+      "description": "Đến 18h chiều 2/1, Công an TP.HCM vẫn đang khám nghiệm hiện trường vụ tai nạn giao thông giữa xe container và xe máy khiến một phụ nữ tử vong.",
+      "link": "https://baoxaydung.vn/tphcm-xe-container-va-cham-xe-may-2-phu-nu-thuong-vong-192270102180637834.htm",
+      "source": "Báo Xây Dựng (ATGT)",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "tai nạn giao thông",
+        "va chạm",
+        "vụ tai nạn"
+      ],
+      "publishedAt": "2027-01-02T11:35:00.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "TP.HCM: Xe container va chạm xe máy, 2 phụ nữ thương vong",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWW11clNnWXNLWHpoMWJheUo2dExKNTZuaG8xaG85UHV4WTVvUGZvQ3BmOEo2aFRVdmY4SVZTQWR0ME53S1JfV2JuSkE2X2doNmdjVGp3M2hiS2czQlVxaEVtaThnUmhQdURXUmh6SWxJNW1oMHJONmRWNk1LbURSbmNuQmhDY3FEaVpTcGp0REZmbWJkLWduVUNJeG5YTmdR?oc=5",
+      "source": "Báo Xây dựng",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "va chạm"
+      ],
+      "publishedAt": "2027-01-02T11:35:00.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Bắc Ninh: 3 ngày, 5 người tử vong do tai nạn giao thông",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdWNwM2gyc3ZobjlYRU9UbGJPUDJLeDlCNTU2bW1zS21qNHZwbU1IQk4zU0NIRlRBSU82THZnSXJZMGFqNGNIbk1SSFozY1pRb0piZjlmNlNtZ2JRWmEyeG5MZmlFbjQ3a3NiWXNBT1dBMWNiMnZkeHJCaVhEVUhPQkVTYXVfTDRtMzdvNUZrSl9fenZoLXJvekN1bnBsa3QzaTIyYmNhOG5mMk03bTcxd29VQQ?oc=5",
+      "source": "Báo Bắc Ninh",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Bắc Ninh",
+      "matchedKeywords": [
+        "tai nạn giao thông"
+      ],
+      "publishedAt": "2027-01-02T11:28:29.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Hai phụ nữ thương vong sau va chạm với xe container gần cầu vượt Tân Vạn",
+      "description": "Xe máy chở hai phụ nữ va chạm với xe container trên quốc lộ 1, đoạn gần cầu vượt Tân Vạn (TPHCM), khiến một người tử vong, người còn lại bị thương.",
+      "link": "https://vietnamnet.vn/tai-nan-gan-cau-vuot-tan-van-o-tphcm-hai-phu-nu-thuong-vong-2590805.html",
+      "source": "VietNamNet",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "va chạm"
+      ],
+      "publishedAt": "2027-01-02T11:15:18.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Công nhân thi công xuyên lễ trên các công trình giao thông trọng điểm ở Ninh Bình",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSDBTbmUzMHdkcXJieXlGM2JrTV94R19fR0EtNFBNazVFeFdpV19wWGFUR1BabnlKSS13ek5xbldHWThObG5IdjR1LW9OZW4xQ2NSOXliclBPZW8zS2F5aUxiMjd3cnJsckFqMUxYTzJDM3hnN0dvT0UybjVYUkkxSFI4Um9Zb05xbEdDX09qNW9BQmk1RmxoZFN6Nm9UM3J4WHIzVjAwdFdkR2NNMlI5Zkpxb3FXeUtJYlpV?oc=5",
+      "source": "Laodong.vn",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Ninh Bình",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2027-01-02T11:10:28.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Xe container va chạm xe máy khiến 2 phụ nữ thương vong ở cửa ngõ phía Đông TPHCM",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSFpKWjdzdGFzbTBnVzhick5vei1iM2VuMi00eURmeWo1M1VLSFctZXNyS2pVbm5TS1U3bktFMEJkQTlDZ1R3aHc4LW50YzlKUk9sSnRMWFdSQVAyNGF1OHh6N2hISFk2dGlvWk9CNE1SeUNudGhBZ3lCUEdEWnNYUWZfVkVUMm5hbUt0RWQ1eVVMQkhSSmJGQjQweVFpcm1LWmt0blZMREJtY1ZtMkFiQnJ0Q1JicmdreEtRWF9aUDF4bVFKb3NrUw?oc=5",
+      "source": "Báo Công an Thành Phố Hồ Chí Minh",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "va chạm"
+      ],
+      "publishedAt": "2027-01-02T11:06:00.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Dự án mở rộng tuyến đường dài gần 30km ở Đồng Nai đã thi công nền đường đạt hơn 40%",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVFRsVzYyaHpvVjlTRUJGTTV5c0V1NllCYkR0em1VUVl1NjF2UXhlTG5vUmE1Y2pfT2pGcmlfMVpQRG96TmxZSnF6ZHFmMzg4cm9RSGJrOEoyTHZlYl90SzN0UjA0NGs2Ynp6cGMzOW92LWdZM1YzVjJEUmx5b3lCcVBaRnoxWGh5X3pRS0VMc04yUzV4bUh5S0hJcjhKNGQzbEV4dmh6QU96bkpwZGRiLXNZOVBaUDFJY1gzbA?oc=5",
+      "source": "Laodong.vn",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Đồng Nai",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2027-01-02T10:57:56.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Liên danh 6 doanh nghiệp trúng thầu nút giao Bình Thái hơn 1.822 tỷ đồng",
+      "description": "Ban Quản lý dự án đầu tư xây dựng các công trình giao thông TPHCM (Ban Giao thông) vừa có quyết định phê duyệt kết quả lựa chọn nhà thầu Xây dựng nút giao thông Bình Thái, dự án xây dựng Vành đai 2 Thành phố, đoạn từ cầu Phú Hữu đến đường Võ Nguyên Giáp. Nút giao Võ Văn Kiệt trên cao tốc Mỹ Thuận - Cần Thơ tăng tốc thảm nhựa ngày đầu năm Ứng dụng AI điều tiết giao thông, giảm ùn tắc tại các nút giao ở Đà Lạt TPHCM: Giao thông tại nút giao đường Nguyễn Thị Minh Khai và Cách Mạng Tháng Tám sáng 12-10",
+      "link": "https://www.sggp.org.vn/lien-danh-6-doanh-nghiep-trung-thau-nut-giao-binh-thai-hon-1822-ty-dong-post889692.html",
+      "source": "Sài Gòn Giải Phóng",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "TP.HCM, Cần Thơ, Lâm Đồng",
+      "matchedKeywords": [
+        "ùn tắc",
+        "điều tiết giao thông"
+      ],
+      "publishedAt": "2027-01-02T10:41:56.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Dự án mở rộng quốc lộ 32 qua Ba Vì xin lùi tiến độ",
+      "description": "Do vướng mắc giải phóng mặt bằng, tái định cư và di dời hạ tầng kỹ thuật khiến khối lượng thi công mới đạt khoảng 46%, Sở Xây dựng Hà Nội vừa đề xuất UBND TP điều chỉnh thời gian hoàn thành dự án nâng cấp, mở rộng quốc lộ 32 qua địa bàn Ba Vì đến hết quý III/2027. Toàn cảnh 'siêu dự án' Trục không gian Quốc lộ 1A đang rốt ráo thi công Sắp thảm nhựa Quốc lộ 1A mở rộng đoạn qua Đại học Bách khoa Hà Nội Tăng tốc dự án mở rộng Quốc lộ 6 hơn 9.500 tỷ đồng Quốc lộ 32 ngập dài 1,5km, nhiều xe chết máy",
+      "link": "https://tienphong.vn/du-an-mo-rong-quoc-lo-32-qua-ba-vi-xin-lui-tien-do-post1908303.tpo",
+      "source": "Tiền Phong",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "mở rộng quốc lộ",
+        "thi công",
+        "nâng cấp",
+        "giải phóng mặt bằng",
+        "ngập"
+      ],
+      "publishedAt": "2027-01-02T10:39:04.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Xe đầu kéo container cán chết người, cửa ngõ phía Đông TPHCM ùn tắc",
+      "description": "(Dân trí) - Vụ tai nạn giao thông giữa xe máy và ô tô đầu kéo container xảy ra tại nút giao Tân Vạn, phường Đông Hòa (TPHCM) khiến hai người thương vong, giao thông ùn tắc.",
+      "link": "https://dantri.com.vn/thoi-su/xe-dau-keo-container-can-chet-nguoi-cua-ngo-phia-dong-tphcm-un-tac-20270102173019257.htm",
+      "source": "Dân Trí",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [
+        "Kẹt xe / Ùn tắc"
+      ],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "tai nạn giao thông",
+        "cán chết",
+        "vụ tai nạn",
+        "giao thông ùn tắc",
+        "ùn tắc"
+      ],
+      "publishedAt": "2027-01-02T10:38:39.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Chiều 2.1.2027: Người dân lỉnh kỉnh hành lý, quà quê trở lại TP.HCM sớm",
+      "description": "Chiều 2.1.2027, Bến xe Miền Tây bắt đầu nhộn nhịp người dân trở lại TP.HCM dù kỳ nghỉ tết dương lịch chưa kết thúc. Có người lên sớm vì muốn tránh kẹt xe.",
+      "link": "https://thanhnien.vn/chieu-212027-nguoi-dan-linh-kinh-hanh-ly-qua-que-tro-lai-tphcm-som-185270102165331977.htm",
+      "source": "Thanh Niên",
+      "categoryId": "ket_xe",
+      "categoryName": "Kẹt xe / Ùn tắc",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "kẹt xe"
+      ],
+      "publishedAt": "2027-01-02T10:38:00.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": false
+    },
+    {
+      "title": "Xe máy đổ dốc, va chạm vào đuôi xe tải khiến 2 người tử vong ở Lâm Đồng",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYUFlaFktM09sTi14U3BtdFB3RHNQU2RfOUktVHliaV8xVlpZbkJDNVFtOUVNdDR6d3ctYWVRNUZ6VHhrSUkybjlTcjg5SzFYVzJJZmhHUWdPNmpGaHVodmk1QU9PRjYzOGhwenJ5dnI5RlJwNm9XOXJiek9OVGp3UVgxZ0NBQkpPckRpSVNKNVJkTXBHQWIyYy0xcXc3QWZkV0pDOThSQlpYaDJI?oc=5",
+      "source": "Laodong.vn",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Lâm Đồng",
+      "matchedKeywords": [
+        "va chạm"
+      ],
+      "publishedAt": "2027-01-02T10:33:09.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Tai nạn giao thông giảm mạnh trong ngày đầu nghỉ Tết",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLUV4UXlZcjFOZC1LTTlJUnQyMzdIeWRMVXFjZ3FjTDFWdFROclFBaUR0WUVUdENvOWFjUE5ERDBVeElRLVpFbEdTaVlub3puVzhldGpGVTUxMjJnWFhCYVJxeGEzcW16alNXNzFMQUYtQlZwS0JBNndPSmloRno5ajN5Rk9OdjI0d1AzdWFKakI4NG9kdjVlUGtESzFEbFE?oc=5",
+      "source": "Báo và Phát thanh Truyền hình Hà Nội",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "tai nạn giao thông"
+      ],
+      "publishedAt": "2027-01-02T10:30:00.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": true
+    },
     {
       "title": "Tài xế xe công nghệ lo giảm thu nhập khi cấm xe xăng ở phố cổ Hà Nội",
       "description": "",
@@ -80,6 +577,22 @@
       ],
       "publishedAt": "2027-01-02T08:46:00.000Z",
       "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "Cao tốc Cao Lãnh - An Hữu thi công “xuyên tết”",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYVRZTUlhbDRIVnpNWGdBWjNCRXNza0tDUzlGUHZ2eWJKS1FxWk1rcHFPODlnQnkyaURma3ktZWFqN1BTU2R3aHNHTDNUT05HaGM1a3dzOE5NZWlQbkxfa2Z5TFVwNmpxU1hUMENCbTc5bVl5VWJNVDlybGJvYVlxUlpVcWVjN25tWXZIRHB5UHk2Q1VpMVZUREt1cE5PZGs?oc=5",
+      "source": "dangcongsan.vn",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Đồng Tháp",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2027-01-02T08:41:34.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
       "isGoogleNews": true
     },
     {
@@ -413,6 +926,23 @@
       ],
       "publishedAt": "2027-01-02T03:51:01.000Z",
       "detectedAt": "2027-01-02T10:23:11.317Z",
+      "isGoogleNews": true
+    },
+    {
+      "title": "TP.HCM yêu cầu xử lý dứt điểm nợ thuế ảo, ngập nước và vướng mắc đất đai",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNemRISmF4cERVNV94Q3VSNkQ0WEN6LUdNcDZtYTVlT1FtRU1LTlBtRThUcFpiVFhpTjY1VnlrNjgzR2JNQjdCajlPcmFMcDdFclBYVTJRUW1hZENnUlJBRXN5ZFp5S0hKam9YNldVZENMQzB3eVNQbWFUZTlBR292aXZ2NEJLRzhjbkVaNkkzZzh3dHpkMGpXQzVkOWhPeWhiUmRTc0phOU9pM1diblFfOUlDM0Ztdw?oc=5",
+      "source": "Báo Xây dựng",
+      "categoryId": "ngap_lut",
+      "categoryName": "Lũ lụt / Ngập nước / Sạt lở",
+      "secondaryCategories": [],
+      "location": "TP.HCM",
+      "matchedKeywords": [
+        "ngập nước",
+        "ngập"
+      ],
+      "publishedAt": "2027-01-02T03:45:00.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
       "isGoogleNews": true
     },
     {
@@ -855,6 +1385,22 @@
       "publishedAt": "2027-01-01T13:24:47.000Z",
       "detectedAt": "2027-01-01T17:39:30.600Z",
       "isGoogleNews": false
+    },
+    {
+      "title": "Ngày đầu nghỉ Tết Dương lịch 2027, tai nạn giao thông giảm sâu cả 3 tiêu chí",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMXZfYXZoVnhXVEpwSlZfaFNlSDJ4N1Qxd0dBcXNmZm9kLU5iNm1NaTJTUGFaQnpIaEtYTUJPRmJUMEhlX2RkelNfT3o1c3Nna0oxR1FScjA1dG1uNWVMc0xQN19CSC15QjZTNk5BRjY5LW5GSEhzV19BXzdJNUo5Y3lFcW1FeW95MDZDWnQ3SjNsZmRRdkpVR0dMb2c1bnFrekRCbTlRazUxVlNDdVl2bllsMFdINUU?oc=5",
+      "source": "Báo Tri thức và Cuộc sống",
+      "categoryId": "tai_nan",
+      "categoryName": "Tai nạn giao thông",
+      "secondaryCategories": [],
+      "location": "Việt Nam (chưa rõ tỉnh/thành)",
+      "matchedKeywords": [
+        "tai nạn giao thông"
+      ],
+      "publishedAt": "2027-01-01T13:15:01.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": true
     },
     {
       "title": "Người hùng bất chấp trời rét lao xuống sông, cứu nữ tài xế ô tô gặp nạn",
@@ -3731,6 +4277,23 @@
       "isGoogleNews": true
     },
     {
+      "title": "Hà Nội cấm xe máy xăng trong vành đai 1 theo khung giờ từ 1/7/2026",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNGVhT3oyN3ExZVQtU0RFSVA3N1M5eXY0RnV5T2RiV0xGMlV5Y1ljWVFZOHl5MXVWTzBzcnFSakFOU080Um1TM3RSLWRCS1U1U3l1bklPdURLTUgyR2xrVmJoQ1UtOEVibE1aTFRucnpFVGFJR1g5aEhJN3Roek5JTE1tZzJEbWw0N1RobUhtUF9YaDFlUUVfTXpwYw?oc=5",
+      "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "categoryId": "cam_duong",
+      "categoryName": "Cấm đường / Phân luồng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "cấm xe",
+        "cấm xe máy"
+      ],
+      "publishedAt": "2026-12-31T08:00:00.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": true
+    },
+    {
       "title": "3 lộ trình tránh ùn tắc cao tốc TPHCM - Long Thành dịp Tết Dương lịch",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcHN6WjEteldlUHp5VkNfVGNhdVdyaGUxRXo1cUJTcWZuVXBhbkw0a3pJeTJjS0FMNy05QUI4LVVaOXpDdG1qck4tYzQ4V29jVjlqVjNrakdhajBWNTdaeHQxb0lJbjBLRnQxUFhCSGNMZXoyWC1ENWc5dTJvR0tpMUxNbVFiRTJmbW1NcXhfeGpJSy05akVlQkN6enBSUnlWaFh5dFZmdzA?oc=5",
@@ -5538,6 +6101,22 @@
       "publishedAt": "2026-12-30T09:05:05.000Z",
       "detectedAt": "2026-12-30T10:38:46.264Z",
       "isGoogleNews": false
+    },
+    {
+      "title": "Vingroup huy động 6.000 người cùng hàng trăm máy móc thi công tuyến đường rộng 90m kết nối trung tâm Hà Nội tới đại đô thị hơn 9.100 ha sở hữu sân vận động lớn nhất thế giới",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPYUZ4ODRMcWpEdnAzbzNjMnpGd3dDNTB4RmtpbmswblRaOUdnRlR6T3Rwa3lyQ29IYmtoR0NxUDUzc194NGtFdWwxcUdNNnA1aFc4aWtvemx6RElpUU83Mk4wU3JNMl9zcnU2bm1NX3luUHBwZjhhc21xbkE4Z2VkQjBKUlUxbVNrZTA5OU9zc1NORzFBVlhFcXZJeTFBelN5UnFFN2dfakpuMDhQYzN1MTVlcDNuZ2Q0Mi1mQnUwN3VmYTRlTXRlNGI2SlV2QWl4LXNkaXh5SnJPOFhHQ2tmOG93UENWWFpHckF2a1I3XzZRUlo0NEh1SE0yNFM2S05KNnZib3pySTgxbHFPYXFtN3N3QjRXYkx6UjBSYXBLM0VKXzZMYXFoalI3ZlN2R1hXUXZ4NnBR?oc=5",
+      "source": "CafeF",
+      "categoryId": "thi_cong",
+      "categoryName": "Thi công / Hạ tầng",
+      "secondaryCategories": [],
+      "location": "Hà Nội",
+      "matchedKeywords": [
+        "thi công"
+      ],
+      "publishedAt": "2026-12-30T09:00:00.000Z",
+      "detectedAt": "2027-01-02T16:59:48.902Z",
+      "isGoogleNews": true
     },
     {
       "title": "Quốc lộ 28 thông xe tạm sau 2 tháng chia cắt vì sạt lở",
